@@ -7,7 +7,10 @@ from pydantic import ValidationError
 from corpus import load_or_create,schedules
 from semantics import Request,extract,render,quantity,MAX
 from study import create_app
-from analysis import inference,holm,read_database
+from analysis import inference,holm,read_database,participant_metrics
+from randomization import schedule_sensitivity
+from power import exact_p
+import numpy as np
 
 class TechnicalTests(unittest.TestCase):
     @classmethod
@@ -60,6 +63,9 @@ class TechnicalTests(unittest.TestCase):
         self.assertEqual(a,inference([1,0,1,-1],boot=100,perm=100))
         self.assertEqual(a['effect'],.25)
         b=[{'p':.01},{'p':.04}];holm(b);self.assertEqual([x['p_holm'] for x in b],[.02,.04])
+    def test_exact_power_tail(self):
+        self.assertAlmostEqual(exact_p(np.array([1,1,1,1])),.125)
+        self.assertAlmostEqual(exact_p(np.array([-1,1,0])),1)
     def test_end_to_end_and_withdrawal(self):
         # Synthetic test-only inputs, never included in the benchmark or study data.
         with tempfile.TemporaryDirectory() as tmp:
@@ -88,7 +94,7 @@ class TechnicalTests(unittest.TestCase):
                 while st['stage']=='recall':
                     resp=c.post('/recall',json={'index':st['index'],'answers':{q['key']:q['choices'][0] for q in st['questions']}});self.assertEqual(resp.status_code,200,resp.text);st=resp.json()
                 self.assertEqual(st['stage'],'recall_done')
-                trial,recall,exclude=read_database(path);self.assertEqual(len(trial),24);self.assertEqual(len(recall),8)
+                trial,recall,exclude=read_database(path);self.assertEqual(len(trial),24);self.assertEqual(len(recall),8); pm=participant_metrics(trial); self.assertEqual(schedule_sensitivity(pm,trial,'M1','P1','B1',resamples=16)['schedule_p'],1)
                 self.assertEqual(c.post('/withdraw').status_code,200)
                 trial,recall,exclude=read_database(path);self.assertTrue(trial.empty);self.assertEqual(exclude.iloc[0].reason,'withdrawn')
 if __name__=='__main__':unittest.main()
