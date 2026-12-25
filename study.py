@@ -53,7 +53,7 @@ class Recall(BaseModel):
 
 def create_app(db_path:Path, collection=False):
     rows=load_or_create(); lookup={r['id']:r for r in rows}
-    schedule_sets={e:schedules(rows,e) for e in ('E2','E3')}
+    schedule_sets={e:schedules(rows,'E2' if e=='pilot' else e) for e in ('E2','E3','pilot')}
     app=FastAPI(docs_url=None,redoc_url=None,openapi_url=None)
     db_path.parent.mkdir(parents=True,exist_ok=True)
     @contextmanager
