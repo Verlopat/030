@@ -47,7 +47,7 @@ def run():
     return out
 def main():
     parser=argparse.ArgumentParser()
-    parser.add_argument('--power',action='store_true');parser.add_argument('--serve',action='store_true');parser.add_argument('--collect',action='store_true');parser.add_argument('--analyze',action='store_true');parser.add_argument('--db',type=Path,default=Path('private/study.sqlite'));parser.add_argument('--port',type=int,default=8000)
+    parser.add_argument('--legacy-study',action='store_true');parser.add_argument('--reps',type=int,default=100);parser.add_argument('--power',action='store_true');parser.add_argument('--serve',action='store_true');parser.add_argument('--collect',action='store_true');parser.add_argument('--analyze',action='store_true');parser.add_argument('--db',type=Path,default=Path('private/study.sqlite'));parser.add_argument('--port',type=int,default=8000)
     args=parser.parse_args()
     for k in ('OMP_NUM_THREADS','OPENBLAS_NUM_THREADS','MKL_NUM_THREADS'):os.environ.setdefault(k,'4')
     if args.collect and not args.serve:parser.error('--collect requires --serve')
@@ -57,7 +57,7 @@ def main():
         import uvicorn
         from study import create_app
         uvicorn.run(create_app(args.db,args.collect),host='127.0.0.1',port=args.port,access_log=False)
-    else:
+    elif args.legacy_study or args.power or args.analyze:
         out=run()
         if args.power:
             from power import simulate
@@ -66,4 +66,14 @@ def main():
             if not args.db.is_file():parser.error('No study database; refusing fabricated observations')
             from analysis import analyze
             print(analyze(args.db,out/'analysis'))
+    else:
+        if args.reps<1:parser.error('reps must be positive')
+        from technical_eval import run as technical_run
+        root=Path('output');root.mkdir(exist_ok=True)
+        i=1
+        while True:
+            out=root/f'technical{i}'
+            try:out.mkdir();break
+            except FileExistsError:i+=1
+        technical_run(out,args.reps)
 if __name__=='__main__':main()
