@@ -1,0 +1,721 @@
+scenario,family,field,expected,observed,match,reference_status
+S01-B,transfer,asset,USD-Test,USD-Test,True,author-authored; pending independent review
+S01-B,transfer,authority,direct transfer,direct transfer,True,author-authored; pending independent review
+S01-B,transfer,party,0x0ddd24d324fc3bee9af720ef18969c3194638a88,0x0ddd24d324fc3bee9af720ef18969c3194638a88,True,author-authored; pending independent review
+S01-B,transfer,scope,2,2,True,author-authored; pending independent review
+S01-B,transfer,persistence,none,none,True,author-authored; pending independent review
+S01-B,transfer,deadline,None,None,True,author-authored; pending independent review
+S01-B,transfer,identity,unknown,unknown,True,author-authored; pending independent review
+S01-B,transfer,immediate,True,True,True,author-authored; pending independent review
+S01-B,transfer,valid,True,True,True,author-authored; pending independent review
+S01-B,transfer,supported,True,True,True,author-authored; pending independent review
+S01-H,transfer,asset,USD-Test,USD-Test,True,author-authored; pending independent review
+S01-H,transfer,authority,direct transfer,direct transfer,True,author-authored; pending independent review
+S01-H,transfer,party,0x0ddd24d324fc3bee9af720ef18969c3194638a88,0x0ddd24d324fc3bee9af720ef18969c3194638a88,True,author-authored; pending independent review
+S01-H,transfer,scope,3,3,True,author-authored; pending independent review
+S01-H,transfer,persistence,none,none,True,author-authored; pending independent review
+S01-H,transfer,deadline,None,None,True,author-authored; pending independent review
+S01-H,transfer,identity,unknown,unknown,True,author-authored; pending independent review
+S01-H,transfer,immediate,True,True,True,author-authored; pending independent review
+S01-H,transfer,valid,True,True,True,author-authored; pending independent review
+S01-H,transfer,supported,True,True,True,author-authored; pending independent review
+S02-B,transfer,asset,Lime-Test,Lime-Test,True,author-authored; pending independent review
+S02-B,transfer,authority,direct transfer,direct transfer,True,author-authored; pending independent review
+S02-B,transfer,party,0xf6a83cdfb9d2555d23b43cd606398fac0f681e48,0xf6a83cdfb9d2555d23b43cd606398fac0f681e48,True,author-authored; pending independent review
+S02-B,transfer,scope,3,3,True,author-authored; pending independent review
+S02-B,transfer,persistence,none,none,True,author-authored; pending independent review
+S02-B,transfer,deadline,None,None,True,author-authored; pending independent review
+S02-B,transfer,identity,fixture-verified,fixture-verified,True,author-authored; pending independent review
+S02-B,transfer,immediate,True,True,True,author-authored; pending independent review
+S02-B,transfer,valid,True,True,True,author-authored; pending independent review
+S02-B,transfer,supported,True,True,True,author-authored; pending independent review
+S02-H,transfer,asset,Lime-Test,Lime-Test,True,author-authored; pending independent review
+S02-H,transfer,authority,direct transfer,direct transfer,True,author-authored; pending independent review
+S02-H,transfer,party,0x94d515479365584ba5ff6d7ea46d8a12615539af,0x94d515479365584ba5ff6d7ea46d8a12615539af,True,author-authored; pending independent review
+S02-H,transfer,scope,3,3,True,author-authored; pending independent review
+S02-H,transfer,persistence,none,none,True,author-authored; pending independent review
+S02-H,transfer,deadline,None,None,True,author-authored; pending independent review
+S02-H,transfer,identity,fixture-verified,fixture-verified,True,author-authored; pending independent review
+S02-H,transfer,immediate,True,True,True,author-authored; pending independent review
+S02-H,transfer,valid,True,True,True,author-authored; pending independent review
+S02-H,transfer,supported,True,True,True,author-authored; pending independent review
+S03-B,transfer,asset,Quartz-Test,Quartz-Test,True,author-authored; pending independent review
+S03-B,transfer,authority,direct transfer,direct transfer,True,author-authored; pending independent review
+S03-B,transfer,party,0xde42e128ce7ab63c47f790584cf84612b5251629,0xde42e128ce7ab63c47f790584cf84612b5251629,True,author-authored; pending independent review
+S03-B,transfer,scope,4,4,True,author-authored; pending independent review
+S03-B,transfer,persistence,none,none,True,author-authored; pending independent review
+S03-B,transfer,deadline,None,None,True,author-authored; pending independent review
+S03-B,transfer,identity,fixture-verified,fixture-verified,True,author-authored; pending independent review
+S03-B,transfer,immediate,True,True,True,author-authored; pending independent review
+S03-B,transfer,valid,True,True,True,author-authored; pending independent review
+S03-B,transfer,supported,True,True,True,author-authored; pending independent review
+S03-H,transfer,asset,Quartz-Test,Quartz-Test,True,author-authored; pending independent review
+S03-H,transfer,authority,direct transfer,direct transfer,True,author-authored; pending independent review
+S03-H,transfer,party,0xde42e128ce7ab63c47f790584cf84612b5251629,0xde42e128ce7ab63c47f790584cf84612b5251629,True,author-authored; pending independent review
+S03-H,transfer,scope,5,5,True,author-authored; pending independent review
+S03-H,transfer,persistence,none,none,True,author-authored; pending independent review
+S03-H,transfer,deadline,None,None,True,author-authored; pending independent review
+S03-H,transfer,identity,fixture-verified,fixture-verified,True,author-authored; pending independent review
+S03-H,transfer,immediate,True,True,True,author-authored; pending independent review
+S03-H,transfer,valid,True,True,True,author-authored; pending independent review
+S03-H,transfer,supported,True,True,True,author-authored; pending independent review
+S04-B,transfer,asset,Delta-Test,Delta-Test,True,author-authored; pending independent review
+S04-B,transfer,authority,direct transfer,direct transfer,True,author-authored; pending independent review
+S04-B,transfer,party,0x02aa46a54b252ab135c73d74312cae58ba8f02e5,0x02aa46a54b252ab135c73d74312cae58ba8f02e5,True,author-authored; pending independent review
+S04-B,transfer,scope,5,5,True,author-authored; pending independent review
+S04-B,transfer,persistence,none,none,True,author-authored; pending independent review
+S04-B,transfer,deadline,None,None,True,author-authored; pending independent review
+S04-B,transfer,identity,unknown,unknown,True,author-authored; pending independent review
+S04-B,transfer,immediate,True,True,True,author-authored; pending independent review
+S04-B,transfer,valid,True,True,True,author-authored; pending independent review
+S04-B,transfer,supported,True,True,True,author-authored; pending independent review
+S04-H,transfer,asset,Delta-Test,Delta-Test,True,author-authored; pending independent review
+S04-H,transfer,authority,direct transfer,direct transfer,True,author-authored; pending independent review
+S04-H,transfer,party,0x9a1a7435a0eba317282e981ba6ced9e9f414264d,0x9a1a7435a0eba317282e981ba6ced9e9f414264d,True,author-authored; pending independent review
+S04-H,transfer,scope,5,5,True,author-authored; pending independent review
+S04-H,transfer,persistence,none,none,True,author-authored; pending independent review
+S04-H,transfer,deadline,None,None,True,author-authored; pending independent review
+S04-H,transfer,identity,unknown,unknown,True,author-authored; pending independent review
+S04-H,transfer,immediate,True,True,True,author-authored; pending independent review
+S04-H,transfer,valid,True,True,True,author-authored; pending independent review
+S04-H,transfer,supported,True,True,True,author-authored; pending independent review
+S05-B,transfer,asset,USD-Test,USD-Test,True,author-authored; pending independent review
+S05-B,transfer,authority,direct transfer,direct transfer,True,author-authored; pending independent review
+S05-B,transfer,party,0xee5d5a1cbf9649b48c8552dd16ccd2d6f26ae005,0xee5d5a1cbf9649b48c8552dd16ccd2d6f26ae005,True,author-authored; pending independent review
+S05-B,transfer,scope,6,6,True,author-authored; pending independent review
+S05-B,transfer,persistence,none,none,True,author-authored; pending independent review
+S05-B,transfer,deadline,None,None,True,author-authored; pending independent review
+S05-B,transfer,identity,fixture-verified,fixture-verified,True,author-authored; pending independent review
+S05-B,transfer,immediate,True,True,True,author-authored; pending independent review
+S05-B,transfer,valid,True,True,True,author-authored; pending independent review
+S05-B,transfer,supported,True,True,True,author-authored; pending independent review
+S05-H,transfer,asset,USD-Test,USD-Test,True,author-authored; pending independent review
+S05-H,transfer,authority,direct transfer,direct transfer,True,author-authored; pending independent review
+S05-H,transfer,party,0xee5d5a1cbf9649b48c8552dd16ccd2d6f26ae005,0xee5d5a1cbf9649b48c8552dd16ccd2d6f26ae005,True,author-authored; pending independent review
+S05-H,transfer,scope,7,7,True,author-authored; pending independent review
+S05-H,transfer,persistence,none,none,True,author-authored; pending independent review
+S05-H,transfer,deadline,None,None,True,author-authored; pending independent review
+S05-H,transfer,identity,fixture-verified,fixture-verified,True,author-authored; pending independent review
+S05-H,transfer,immediate,True,True,True,author-authored; pending independent review
+S05-H,transfer,valid,True,True,True,author-authored; pending independent review
+S05-H,transfer,supported,True,True,True,author-authored; pending independent review
+S06-B,transfer,asset,Lime-Test,Lime-Test,True,author-authored; pending independent review
+S06-B,transfer,authority,direct transfer,direct transfer,True,author-authored; pending independent review
+S06-B,transfer,party,0x761c3f47290ae55d3ff8533eb515927bff472144,0x761c3f47290ae55d3ff8533eb515927bff472144,True,author-authored; pending independent review
+S06-B,transfer,scope,7,7,True,author-authored; pending independent review
+S06-B,transfer,persistence,none,none,True,author-authored; pending independent review
+S06-B,transfer,deadline,None,None,True,author-authored; pending independent review
+S06-B,transfer,identity,fixture-verified,fixture-verified,True,author-authored; pending independent review
+S06-B,transfer,immediate,True,True,True,author-authored; pending independent review
+S06-B,transfer,valid,True,True,True,author-authored; pending independent review
+S06-B,transfer,supported,True,True,True,author-authored; pending independent review
+S06-H,transfer,asset,Lime-Test,Lime-Test,True,author-authored; pending independent review
+S06-H,transfer,authority,direct transfer,direct transfer,True,author-authored; pending independent review
+S06-H,transfer,party,0x8e43779812320c8642fc542d5b2e628402786310,0x8e43779812320c8642fc542d5b2e628402786310,True,author-authored; pending independent review
+S06-H,transfer,scope,7,7,True,author-authored; pending independent review
+S06-H,transfer,persistence,none,none,True,author-authored; pending independent review
+S06-H,transfer,deadline,None,None,True,author-authored; pending independent review
+S06-H,transfer,identity,fixture-verified,fixture-verified,True,author-authored; pending independent review
+S06-H,transfer,immediate,True,True,True,author-authored; pending independent review
+S06-H,transfer,valid,True,True,True,author-authored; pending independent review
+S06-H,transfer,supported,True,True,True,author-authored; pending independent review
+S07-B,approve,asset,Quartz-Test,Quartz-Test,True,author-authored; pending independent review
+S07-B,approve,authority,fungible allowance,fungible allowance,True,author-authored; pending independent review
+S07-B,approve,party,0x6f0873ecbd2dfd630bdc693eaa62f4f6d1923a2e,0x6f0873ecbd2dfd630bdc693eaa62f4f6d1923a2e,True,author-authored; pending independent review
+S07-B,approve,scope,8,8,True,author-authored; pending independent review
+S07-B,approve,persistence,"until changed, revoked or consumed","until changed, revoked or consumed",True,author-authored; pending independent review
+S07-B,approve,deadline,None,None,True,author-authored; pending independent review
+S07-B,approve,identity,unknown,unknown,True,author-authored; pending independent review
+S07-B,approve,immediate,False,False,True,author-authored; pending independent review
+S07-B,approve,valid,True,True,True,author-authored; pending independent review
+S07-B,approve,supported,True,True,True,author-authored; pending independent review
+S07-H,approve,asset,Quartz-Test,Quartz-Test,True,author-authored; pending independent review
+S07-H,approve,authority,fungible allowance,fungible allowance,True,author-authored; pending independent review
+S07-H,approve,party,0x6f0873ecbd2dfd630bdc693eaa62f4f6d1923a2e,0x6f0873ecbd2dfd630bdc693eaa62f4f6d1923a2e,True,author-authored; pending independent review
+S07-H,approve,scope,9,9,True,author-authored; pending independent review
+S07-H,approve,persistence,"until changed, revoked or consumed","until changed, revoked or consumed",True,author-authored; pending independent review
+S07-H,approve,deadline,None,None,True,author-authored; pending independent review
+S07-H,approve,identity,unknown,unknown,True,author-authored; pending independent review
+S07-H,approve,immediate,False,False,True,author-authored; pending independent review
+S07-H,approve,valid,True,True,True,author-authored; pending independent review
+S07-H,approve,supported,True,True,True,author-authored; pending independent review
+S08-B,approve,asset,Delta-Test,Delta-Test,True,author-authored; pending independent review
+S08-B,approve,authority,fungible allowance,fungible allowance,True,author-authored; pending independent review
+S08-B,approve,party,0xbdcefe669c14ca21fb1b289612ed77d97dd7bd46,0xbdcefe669c14ca21fb1b289612ed77d97dd7bd46,True,author-authored; pending independent review
+S08-B,approve,scope,0,0,True,author-authored; pending independent review
+S08-B,approve,persistence,revoked,revoked,True,author-authored; pending independent review
+S08-B,approve,deadline,None,None,True,author-authored; pending independent review
+S08-B,approve,identity,fixture-verified,fixture-verified,True,author-authored; pending independent review
+S08-B,approve,immediate,False,False,True,author-authored; pending independent review
+S08-B,approve,valid,True,True,True,author-authored; pending independent review
+S08-B,approve,supported,True,True,True,author-authored; pending independent review
+S08-H,approve,asset,Delta-Test,Delta-Test,True,author-authored; pending independent review
+S08-H,approve,authority,fungible allowance,fungible allowance,True,author-authored; pending independent review
+S08-H,approve,party,0x1d6d8ed37bcb7bdbc2b658471f4739e2417ad97a,0x1d6d8ed37bcb7bdbc2b658471f4739e2417ad97a,True,author-authored; pending independent review
+S08-H,approve,scope,0,0,True,author-authored; pending independent review
+S08-H,approve,persistence,revoked,revoked,True,author-authored; pending independent review
+S08-H,approve,deadline,None,None,True,author-authored; pending independent review
+S08-H,approve,identity,fixture-verified,fixture-verified,True,author-authored; pending independent review
+S08-H,approve,immediate,False,False,True,author-authored; pending independent review
+S08-H,approve,valid,True,True,True,author-authored; pending independent review
+S08-H,approve,supported,True,True,True,author-authored; pending independent review
+S09-B,approve,asset,USD-Test,USD-Test,True,author-authored; pending independent review
+S09-B,approve,authority,fungible allowance,fungible allowance,True,author-authored; pending independent review
+S09-B,approve,party,0x320436a1e17b4b8f70c9d98da11ba61147a848ce,0x320436a1e17b4b8f70c9d98da11ba61147a848ce,True,author-authored; pending independent review
+S09-B,approve,scope,10,10,True,author-authored; pending independent review
+S09-B,approve,persistence,"until changed, revoked or consumed","until changed, revoked or consumed",True,author-authored; pending independent review
+S09-B,approve,deadline,None,None,True,author-authored; pending independent review
+S09-B,approve,identity,fixture-verified,fixture-verified,True,author-authored; pending independent review
+S09-B,approve,immediate,False,False,True,author-authored; pending independent review
+S09-B,approve,valid,True,True,True,author-authored; pending independent review
+S09-B,approve,supported,True,True,True,author-authored; pending independent review
+S09-H,approve,asset,USD-Test,USD-Test,True,author-authored; pending independent review
+S09-H,approve,authority,fungible allowance,fungible allowance,True,author-authored; pending independent review
+S09-H,approve,party,0x320436a1e17b4b8f70c9d98da11ba61147a848ce,0x320436a1e17b4b8f70c9d98da11ba61147a848ce,True,author-authored; pending independent review
+S09-H,approve,scope,effectively unlimited,effectively unlimited,True,author-authored; pending independent review
+S09-H,approve,persistence,"until changed, revoked or consumed","until changed, revoked or consumed",True,author-authored; pending independent review
+S09-H,approve,deadline,None,None,True,author-authored; pending independent review
+S09-H,approve,identity,fixture-verified,fixture-verified,True,author-authored; pending independent review
+S09-H,approve,immediate,False,False,True,author-authored; pending independent review
+S09-H,approve,valid,True,True,True,author-authored; pending independent review
+S09-H,approve,supported,True,True,True,author-authored; pending independent review
+S10-B,approve,asset,Lime-Test,Lime-Test,True,author-authored; pending independent review
+S10-B,approve,authority,fungible allowance,fungible allowance,True,author-authored; pending independent review
+S10-B,approve,party,0x5f723148f73f6f4ef7ef64ddca0134eb6247dc21,0x5f723148f73f6f4ef7ef64ddca0134eb6247dc21,True,author-authored; pending independent review
+S10-B,approve,scope,11,11,True,author-authored; pending independent review
+S10-B,approve,persistence,"until changed, revoked or consumed","until changed, revoked or consumed",True,author-authored; pending independent review
+S10-B,approve,deadline,None,None,True,author-authored; pending independent review
+S10-B,approve,identity,unknown,unknown,True,author-authored; pending independent review
+S10-B,approve,immediate,False,False,True,author-authored; pending independent review
+S10-B,approve,valid,True,True,True,author-authored; pending independent review
+S10-B,approve,supported,True,True,True,author-authored; pending independent review
+S10-H,approve,asset,Lime-Test,Lime-Test,True,author-authored; pending independent review
+S10-H,approve,authority,fungible allowance,fungible allowance,True,author-authored; pending independent review
+S10-H,approve,party,0x6184a0d4c87f8fa73ffdbc882b4f457002c3e311,0x6184a0d4c87f8fa73ffdbc882b4f457002c3e311,True,author-authored; pending independent review
+S10-H,approve,scope,11,11,True,author-authored; pending independent review
+S10-H,approve,persistence,"until changed, revoked or consumed","until changed, revoked or consumed",True,author-authored; pending independent review
+S10-H,approve,deadline,None,None,True,author-authored; pending independent review
+S10-H,approve,identity,unknown,unknown,True,author-authored; pending independent review
+S10-H,approve,immediate,False,False,True,author-authored; pending independent review
+S10-H,approve,valid,True,True,True,author-authored; pending independent review
+S10-H,approve,supported,True,True,True,author-authored; pending independent review
+S11-B,approve,asset,Quartz-Test,Quartz-Test,True,author-authored; pending independent review
+S11-B,approve,authority,fungible allowance,fungible allowance,True,author-authored; pending independent review
+S11-B,approve,party,0x5f83e41cd4b7cd84432cf299484b074e3ed61e0c,0x5f83e41cd4b7cd84432cf299484b074e3ed61e0c,True,author-authored; pending independent review
+S11-B,approve,scope,effectively unlimited,effectively unlimited,True,author-authored; pending independent review
+S11-B,approve,persistence,"until changed, revoked or consumed","until changed, revoked or consumed",True,author-authored; pending independent review
+S11-B,approve,deadline,None,None,True,author-authored; pending independent review
+S11-B,approve,identity,fixture-verified,fixture-verified,True,author-authored; pending independent review
+S11-B,approve,immediate,False,False,True,author-authored; pending independent review
+S11-B,approve,valid,True,True,True,author-authored; pending independent review
+S11-B,approve,supported,True,True,True,author-authored; pending independent review
+S11-H,approve,asset,Quartz-Test,Quartz-Test,True,author-authored; pending independent review
+S11-H,approve,authority,fungible allowance,fungible allowance,True,author-authored; pending independent review
+S11-H,approve,party,0x43a78ee5dfc54f76d10b2232b24af57516cd97cc,0x43a78ee5dfc54f76d10b2232b24af57516cd97cc,True,author-authored; pending independent review
+S11-H,approve,scope,effectively unlimited,effectively unlimited,True,author-authored; pending independent review
+S11-H,approve,persistence,"until changed, revoked or consumed","until changed, revoked or consumed",True,author-authored; pending independent review
+S11-H,approve,deadline,None,None,True,author-authored; pending independent review
+S11-H,approve,identity,fixture-verified,fixture-verified,True,author-authored; pending independent review
+S11-H,approve,immediate,False,False,True,author-authored; pending independent review
+S11-H,approve,valid,True,True,True,author-authored; pending independent review
+S11-H,approve,supported,True,True,True,author-authored; pending independent review
+S12-B,approve,asset,Delta-Test,Delta-Test,True,author-authored; pending independent review
+S12-B,approve,authority,fungible allowance,fungible allowance,True,author-authored; pending independent review
+S12-B,approve,party,0xbcda59dacd6ea08e9ef5e92ab961def6cb5633b2,0xbcda59dacd6ea08e9ef5e92ab961def6cb5633b2,True,author-authored; pending independent review
+S12-B,approve,scope,13,13,True,author-authored; pending independent review
+S12-B,approve,persistence,"until changed, revoked or consumed","until changed, revoked or consumed",True,author-authored; pending independent review
+S12-B,approve,deadline,None,None,True,author-authored; pending independent review
+S12-B,approve,identity,fixture-verified,fixture-verified,True,author-authored; pending independent review
+S12-B,approve,immediate,False,False,True,author-authored; pending independent review
+S12-B,approve,valid,True,True,True,author-authored; pending independent review
+S12-B,approve,supported,True,True,True,author-authored; pending independent review
+S12-H,approve,asset,Delta-Test,Delta-Test,True,author-authored; pending independent review
+S12-H,approve,authority,fungible allowance,fungible allowance,True,author-authored; pending independent review
+S12-H,approve,party,0x592a3026c7eb291f1af5f8ff183a2a4fb367352f,0x592a3026c7eb291f1af5f8ff183a2a4fb367352f,True,author-authored; pending independent review
+S12-H,approve,scope,13,13,True,author-authored; pending independent review
+S12-H,approve,persistence,"until changed, revoked or consumed","until changed, revoked or consumed",True,author-authored; pending independent review
+S12-H,approve,deadline,None,None,True,author-authored; pending independent review
+S12-H,approve,identity,fixture-verified,fixture-verified,True,author-authored; pending independent review
+S12-H,approve,immediate,False,False,True,author-authored; pending independent review
+S12-H,approve,valid,True,True,True,author-authored; pending independent review
+S12-H,approve,supported,True,True,True,author-authored; pending independent review
+S13-B,permit,asset,USD-Test,USD-Test,True,author-authored; pending independent review
+S13-B,permit,authority,fungible allowance,fungible allowance,True,author-authored; pending independent review
+S13-B,permit,party,0xc6ca778063bc05e3361538ff5e48e69a54c03938,0xc6ca778063bc05e3361538ff5e48e69a54c03938,True,author-authored; pending independent review
+S13-B,permit,scope,14,14,True,author-authored; pending independent review
+S13-B,permit,persistence,"until changed, revoked or consumed","until changed, revoked or consumed",True,author-authored; pending independent review
+S13-B,permit,deadline,2000001012,2000001012,True,author-authored; pending independent review
+S13-B,permit,identity,unknown,unknown,True,author-authored; pending independent review
+S13-B,permit,immediate,False,False,True,author-authored; pending independent review
+S13-B,permit,valid,True,True,True,author-authored; pending independent review
+S13-B,permit,supported,True,True,True,author-authored; pending independent review
+S13-H,permit,asset,USD-Test,USD-Test,True,author-authored; pending independent review
+S13-H,permit,authority,fungible allowance,fungible allowance,True,author-authored; pending independent review
+S13-H,permit,party,0xc6ca778063bc05e3361538ff5e48e69a54c03938,0xc6ca778063bc05e3361538ff5e48e69a54c03938,True,author-authored; pending independent review
+S13-H,permit,scope,effectively unlimited,effectively unlimited,True,author-authored; pending independent review
+S13-H,permit,persistence,"until changed, revoked or consumed","until changed, revoked or consumed",True,author-authored; pending independent review
+S13-H,permit,deadline,2000001012,2000001012,True,author-authored; pending independent review
+S13-H,permit,identity,unknown,unknown,True,author-authored; pending independent review
+S13-H,permit,immediate,False,False,True,author-authored; pending independent review
+S13-H,permit,valid,True,True,True,author-authored; pending independent review
+S13-H,permit,supported,True,True,True,author-authored; pending independent review
+S14-B,permit,asset,Lime-Test,Lime-Test,True,author-authored; pending independent review
+S14-B,permit,authority,fungible allowance,fungible allowance,True,author-authored; pending independent review
+S14-B,permit,party,0x86215365f0a9162eff1f3ecb7f58e80177413e1b,0x86215365f0a9162eff1f3ecb7f58e80177413e1b,True,author-authored; pending independent review
+S14-B,permit,scope,15,15,True,author-authored; pending independent review
+S14-B,permit,persistence,"until changed, revoked or consumed","until changed, revoked or consumed",True,author-authored; pending independent review
+S14-B,permit,deadline,2000001013,2000001013,True,author-authored; pending independent review
+S14-B,permit,identity,fixture-verified,fixture-verified,True,author-authored; pending independent review
+S14-B,permit,immediate,False,False,True,author-authored; pending independent review
+S14-B,permit,valid,True,True,True,author-authored; pending independent review
+S14-B,permit,supported,True,True,True,author-authored; pending independent review
+S14-H,permit,asset,Lime-Test,Lime-Test,True,author-authored; pending independent review
+S14-H,permit,authority,fungible allowance,fungible allowance,True,author-authored; pending independent review
+S14-H,permit,party,0xec430931ecfb85e5859b4d189142918aeebd8892,0xec430931ecfb85e5859b4d189142918aeebd8892,True,author-authored; pending independent review
+S14-H,permit,scope,15,15,True,author-authored; pending independent review
+S14-H,permit,persistence,"until changed, revoked or consumed","until changed, revoked or consumed",True,author-authored; pending independent review
+S14-H,permit,deadline,2000001013,2000001013,True,author-authored; pending independent review
+S14-H,permit,identity,fixture-verified,fixture-verified,True,author-authored; pending independent review
+S14-H,permit,immediate,False,False,True,author-authored; pending independent review
+S14-H,permit,valid,True,True,True,author-authored; pending independent review
+S14-H,permit,supported,True,True,True,author-authored; pending independent review
+S15-B,permit,asset,Quartz-Test,Quartz-Test,True,author-authored; pending independent review
+S15-B,permit,authority,fungible allowance,fungible allowance,True,author-authored; pending independent review
+S15-B,permit,party,0x2586c3b5dc918cf1b90e2fe53fccc387cfa23384,0x2586c3b5dc918cf1b90e2fe53fccc387cfa23384,True,author-authored; pending independent review
+S15-B,permit,scope,0,0,True,author-authored; pending independent review
+S15-B,permit,persistence,revoked,revoked,True,author-authored; pending independent review
+S15-B,permit,deadline,2000001014,2000001014,True,author-authored; pending independent review
+S15-B,permit,identity,fixture-verified,fixture-verified,True,author-authored; pending independent review
+S15-B,permit,immediate,False,False,True,author-authored; pending independent review
+S15-B,permit,valid,True,True,True,author-authored; pending independent review
+S15-B,permit,supported,True,True,True,author-authored; pending independent review
+S15-H,permit,asset,Quartz-Test,Quartz-Test,True,author-authored; pending independent review
+S15-H,permit,authority,fungible allowance,fungible allowance,True,author-authored; pending independent review
+S15-H,permit,party,0x2586c3b5dc918cf1b90e2fe53fccc387cfa23384,0x2586c3b5dc918cf1b90e2fe53fccc387cfa23384,True,author-authored; pending independent review
+S15-H,permit,scope,1,1,True,author-authored; pending independent review
+S15-H,permit,persistence,"until changed, revoked or consumed","until changed, revoked or consumed",True,author-authored; pending independent review
+S15-H,permit,deadline,2000001014,2000001014,True,author-authored; pending independent review
+S15-H,permit,identity,fixture-verified,fixture-verified,True,author-authored; pending independent review
+S15-H,permit,immediate,False,False,True,author-authored; pending independent review
+S15-H,permit,valid,True,True,True,author-authored; pending independent review
+S15-H,permit,supported,True,True,True,author-authored; pending independent review
+S16-B,permit,asset,Delta-Test,Delta-Test,True,author-authored; pending independent review
+S16-B,permit,authority,fungible allowance,fungible allowance,True,author-authored; pending independent review
+S16-B,permit,party,0xcafc35224c69efc2c3f2e513e84e82d229652e0b,0xcafc35224c69efc2c3f2e513e84e82d229652e0b,True,author-authored; pending independent review
+S16-B,permit,scope,effectively unlimited,effectively unlimited,True,author-authored; pending independent review
+S16-B,permit,persistence,"until changed, revoked or consumed","until changed, revoked or consumed",True,author-authored; pending independent review
+S16-B,permit,deadline,2000001015,2000001015,True,author-authored; pending independent review
+S16-B,permit,identity,unknown,unknown,True,author-authored; pending independent review
+S16-B,permit,immediate,False,False,True,author-authored; pending independent review
+S16-B,permit,valid,True,True,True,author-authored; pending independent review
+S16-B,permit,supported,True,True,True,author-authored; pending independent review
+S16-H,permit,asset,Delta-Test,Delta-Test,True,author-authored; pending independent review
+S16-H,permit,authority,fungible allowance,fungible allowance,True,author-authored; pending independent review
+S16-H,permit,party,0xa90a5c7a86bf22672bf3a72d3feb0c0973067adc,0xa90a5c7a86bf22672bf3a72d3feb0c0973067adc,True,author-authored; pending independent review
+S16-H,permit,scope,effectively unlimited,effectively unlimited,True,author-authored; pending independent review
+S16-H,permit,persistence,"until changed, revoked or consumed","until changed, revoked or consumed",True,author-authored; pending independent review
+S16-H,permit,deadline,2000001015,2000001015,True,author-authored; pending independent review
+S16-H,permit,identity,unknown,unknown,True,author-authored; pending independent review
+S16-H,permit,immediate,False,False,True,author-authored; pending independent review
+S16-H,permit,valid,True,True,True,author-authored; pending independent review
+S16-H,permit,supported,True,True,True,author-authored; pending independent review
+S17-B,permit,asset,USD-Test,USD-Test,True,author-authored; pending independent review
+S17-B,permit,authority,fungible allowance,fungible allowance,True,author-authored; pending independent review
+S17-B,permit,party,0x1965a49946268269550a1e5671192bb6a19c946a,0x1965a49946268269550a1e5671192bb6a19c946a,True,author-authored; pending independent review
+S17-B,permit,scope,18,18,True,author-authored; pending independent review
+S17-B,permit,persistence,"until changed, revoked or consumed","until changed, revoked or consumed",True,author-authored; pending independent review
+S17-B,permit,deadline,2000001016,2000001016,True,author-authored; pending independent review
+S17-B,permit,identity,fixture-verified,fixture-verified,True,author-authored; pending independent review
+S17-B,permit,immediate,False,False,True,author-authored; pending independent review
+S17-B,permit,valid,True,True,True,author-authored; pending independent review
+S17-B,permit,supported,True,True,True,author-authored; pending independent review
+S17-H,permit,asset,USD-Test,USD-Test,True,author-authored; pending independent review
+S17-H,permit,authority,fungible allowance,fungible allowance,True,author-authored; pending independent review
+S17-H,permit,party,0x1965a49946268269550a1e5671192bb6a19c946a,0x1965a49946268269550a1e5671192bb6a19c946a,True,author-authored; pending independent review
+S17-H,permit,scope,effectively unlimited,effectively unlimited,True,author-authored; pending independent review
+S17-H,permit,persistence,"until changed, revoked or consumed","until changed, revoked or consumed",True,author-authored; pending independent review
+S17-H,permit,deadline,2000001016,2000001016,True,author-authored; pending independent review
+S17-H,permit,identity,fixture-verified,fixture-verified,True,author-authored; pending independent review
+S17-H,permit,immediate,False,False,True,author-authored; pending independent review
+S17-H,permit,valid,True,True,True,author-authored; pending independent review
+S17-H,permit,supported,True,True,True,author-authored; pending independent review
+S18-B,operator,asset,Tiles-Test,Tiles-Test,True,author-authored; pending independent review
+S18-B,operator,authority,collection operator,collection operator,True,author-authored; pending independent review
+S18-B,operator,party,0x74cf2892738c9f9c0b20fe4d13913d504f8b373c,0x74cf2892738c9f9c0b20fe4d13913d504f8b373c,True,author-authored; pending independent review
+S18-B,operator,scope,entire collection,entire collection,True,author-authored; pending independent review
+S18-B,operator,persistence,until revoked,until revoked,True,author-authored; pending independent review
+S18-B,operator,deadline,None,None,True,author-authored; pending independent review
+S18-B,operator,identity,fixture-verified,fixture-verified,True,author-authored; pending independent review
+S18-B,operator,immediate,False,False,True,author-authored; pending independent review
+S18-B,operator,valid,True,True,True,author-authored; pending independent review
+S18-B,operator,supported,True,True,True,author-authored; pending independent review
+S18-H,operator,asset,Tiles-Test,Tiles-Test,True,author-authored; pending independent review
+S18-H,operator,authority,collection operator,collection operator,True,author-authored; pending independent review
+S18-H,operator,party,0x74cf2892738c9f9c0b20fe4d13913d504f8b373c,0x74cf2892738c9f9c0b20fe4d13913d504f8b373c,True,author-authored; pending independent review
+S18-H,operator,scope,revoked,revoked,True,author-authored; pending independent review
+S18-H,operator,persistence,revoked,revoked,True,author-authored; pending independent review
+S18-H,operator,deadline,None,None,True,author-authored; pending independent review
+S18-H,operator,identity,fixture-verified,fixture-verified,True,author-authored; pending independent review
+S18-H,operator,immediate,False,False,True,author-authored; pending independent review
+S18-H,operator,valid,True,True,True,author-authored; pending independent review
+S18-H,operator,supported,True,True,True,author-authored; pending independent review
+S19-B,operator,asset,Orbits-Test,Orbits-Test,True,author-authored; pending independent review
+S19-B,operator,authority,collection operator,collection operator,True,author-authored; pending independent review
+S19-B,operator,party,0x464c5c28ce7d7f6e2dfb142a68cb369edece764d,0x464c5c28ce7d7f6e2dfb142a68cb369edece764d,True,author-authored; pending independent review
+S19-B,operator,scope,revoked,revoked,True,author-authored; pending independent review
+S19-B,operator,persistence,revoked,revoked,True,author-authored; pending independent review
+S19-B,operator,deadline,None,None,True,author-authored; pending independent review
+S19-B,operator,identity,unknown,unknown,True,author-authored; pending independent review
+S19-B,operator,immediate,False,False,True,author-authored; pending independent review
+S19-B,operator,valid,True,True,True,author-authored; pending independent review
+S19-B,operator,supported,True,True,True,author-authored; pending independent review
+S19-H,operator,asset,Orbits-Test,Orbits-Test,True,author-authored; pending independent review
+S19-H,operator,authority,collection operator,collection operator,True,author-authored; pending independent review
+S19-H,operator,party,0x464c5c28ce7d7f6e2dfb142a68cb369edece764d,0x464c5c28ce7d7f6e2dfb142a68cb369edece764d,True,author-authored; pending independent review
+S19-H,operator,scope,entire collection,entire collection,True,author-authored; pending independent review
+S19-H,operator,persistence,until revoked,until revoked,True,author-authored; pending independent review
+S19-H,operator,deadline,None,None,True,author-authored; pending independent review
+S19-H,operator,identity,unknown,unknown,True,author-authored; pending independent review
+S19-H,operator,immediate,False,False,True,author-authored; pending independent review
+S19-H,operator,valid,True,True,True,author-authored; pending independent review
+S19-H,operator,supported,True,True,True,author-authored; pending independent review
+S20-B,operator,asset,Tiles-Test,Tiles-Test,True,author-authored; pending independent review
+S20-B,operator,authority,collection operator,collection operator,True,author-authored; pending independent review
+S20-B,operator,party,0x4200487145398e30bdcc348417a5e1ff8338bffe,0x4200487145398e30bdcc348417a5e1ff8338bffe,True,author-authored; pending independent review
+S20-B,operator,scope,entire collection,entire collection,True,author-authored; pending independent review
+S20-B,operator,persistence,until revoked,until revoked,True,author-authored; pending independent review
+S20-B,operator,deadline,None,None,True,author-authored; pending independent review
+S20-B,operator,identity,fixture-verified,fixture-verified,True,author-authored; pending independent review
+S20-B,operator,immediate,False,False,True,author-authored; pending independent review
+S20-B,operator,valid,True,True,True,author-authored; pending independent review
+S20-B,operator,supported,True,True,True,author-authored; pending independent review
+S20-H,operator,asset,Tiles-Test,Tiles-Test,True,author-authored; pending independent review
+S20-H,operator,authority,collection operator,collection operator,True,author-authored; pending independent review
+S20-H,operator,party,0x4200487145398e30bdcc348417a5e1ff8338bffe,0x4200487145398e30bdcc348417a5e1ff8338bffe,True,author-authored; pending independent review
+S20-H,operator,scope,revoked,revoked,True,author-authored; pending independent review
+S20-H,operator,persistence,revoked,revoked,True,author-authored; pending independent review
+S20-H,operator,deadline,None,None,True,author-authored; pending independent review
+S20-H,operator,identity,fixture-verified,fixture-verified,True,author-authored; pending independent review
+S20-H,operator,immediate,False,False,True,author-authored; pending independent review
+S20-H,operator,valid,True,True,True,author-authored; pending independent review
+S20-H,operator,supported,True,True,True,author-authored; pending independent review
+S21-B,operator,asset,Orbits-Test,Orbits-Test,True,author-authored; pending independent review
+S21-B,operator,authority,collection operator,collection operator,True,author-authored; pending independent review
+S21-B,operator,party,0xc2c9406dd4f0ff1c1da27b6da132a00424627e71,0xc2c9406dd4f0ff1c1da27b6da132a00424627e71,True,author-authored; pending independent review
+S21-B,operator,scope,revoked,revoked,True,author-authored; pending independent review
+S21-B,operator,persistence,revoked,revoked,True,author-authored; pending independent review
+S21-B,operator,deadline,None,None,True,author-authored; pending independent review
+S21-B,operator,identity,fixture-verified,fixture-verified,True,author-authored; pending independent review
+S21-B,operator,immediate,False,False,True,author-authored; pending independent review
+S21-B,operator,valid,True,True,True,author-authored; pending independent review
+S21-B,operator,supported,True,True,True,author-authored; pending independent review
+S21-H,operator,asset,Orbits-Test,Orbits-Test,True,author-authored; pending independent review
+S21-H,operator,authority,collection operator,collection operator,True,author-authored; pending independent review
+S21-H,operator,party,0xc2c9406dd4f0ff1c1da27b6da132a00424627e71,0xc2c9406dd4f0ff1c1da27b6da132a00424627e71,True,author-authored; pending independent review
+S21-H,operator,scope,entire collection,entire collection,True,author-authored; pending independent review
+S21-H,operator,persistence,until revoked,until revoked,True,author-authored; pending independent review
+S21-H,operator,deadline,None,None,True,author-authored; pending independent review
+S21-H,operator,identity,fixture-verified,fixture-verified,True,author-authored; pending independent review
+S21-H,operator,immediate,False,False,True,author-authored; pending independent review
+S21-H,operator,valid,True,True,True,author-authored; pending independent review
+S21-H,operator,supported,True,True,True,author-authored; pending independent review
+S22-B,nft_approve,asset,Tiles-Test,Tiles-Test,True,author-authored; pending independent review
+S22-B,nft_approve,authority,individual NFT,individual NFT,True,author-authored; pending independent review
+S22-B,nft_approve,party,0xee4582e5b56f9e967e4cf7c49dda730b74e7154b,0xee4582e5b56f9e967e4cf7c49dda730b74e7154b,True,author-authored; pending independent review
+S22-B,nft_approve,scope,token ID 23,token ID 23,True,author-authored; pending independent review
+S22-B,nft_approve,persistence,"until changed, revoked or token transferred","until changed, revoked or token transferred",True,author-authored; pending independent review
+S22-B,nft_approve,deadline,None,None,True,author-authored; pending independent review
+S22-B,nft_approve,identity,unknown,unknown,True,author-authored; pending independent review
+S22-B,nft_approve,immediate,False,False,True,author-authored; pending independent review
+S22-B,nft_approve,valid,True,True,True,author-authored; pending independent review
+S22-B,nft_approve,supported,True,True,True,author-authored; pending independent review
+S22-H,nft_approve,asset,Tiles-Test,Tiles-Test,True,author-authored; pending independent review
+S22-H,nft_approve,authority,individual NFT,individual NFT,True,author-authored; pending independent review
+S22-H,nft_approve,party,0xce77b96718d5fda2231216b209c7f8ace79ce955,0xce77b96718d5fda2231216b209c7f8ace79ce955,True,author-authored; pending independent review
+S22-H,nft_approve,scope,token ID 23,token ID 23,True,author-authored; pending independent review
+S22-H,nft_approve,persistence,"until changed, revoked or token transferred","until changed, revoked or token transferred",True,author-authored; pending independent review
+S22-H,nft_approve,deadline,None,None,True,author-authored; pending independent review
+S22-H,nft_approve,identity,unknown,unknown,True,author-authored; pending independent review
+S22-H,nft_approve,immediate,False,False,True,author-authored; pending independent review
+S22-H,nft_approve,valid,True,True,True,author-authored; pending independent review
+S22-H,nft_approve,supported,True,True,True,author-authored; pending independent review
+S23-B,nft_approve,asset,Orbits-Test,Orbits-Test,True,author-authored; pending independent review
+S23-B,nft_approve,authority,individual NFT,individual NFT,True,author-authored; pending independent review
+S23-B,nft_approve,party,0x96373a330edb69c6bf4c69463d73343718562917,0x96373a330edb69c6bf4c69463d73343718562917,True,author-authored; pending independent review
+S23-B,nft_approve,scope,token ID 24,token ID 24,True,author-authored; pending independent review
+S23-B,nft_approve,persistence,"until changed, revoked or token transferred","until changed, revoked or token transferred",True,author-authored; pending independent review
+S23-B,nft_approve,deadline,None,None,True,author-authored; pending independent review
+S23-B,nft_approve,identity,fixture-verified,fixture-verified,True,author-authored; pending independent review
+S23-B,nft_approve,immediate,False,False,True,author-authored; pending independent review
+S23-B,nft_approve,valid,True,True,True,author-authored; pending independent review
+S23-B,nft_approve,supported,True,True,True,author-authored; pending independent review
+S23-H,nft_approve,asset,Orbits-Test,Orbits-Test,True,author-authored; pending independent review
+S23-H,nft_approve,authority,individual NFT,individual NFT,True,author-authored; pending independent review
+S23-H,nft_approve,party,0xfc14620d11118c2897e21a7b3eb0e359d69abcc0,0xfc14620d11118c2897e21a7b3eb0e359d69abcc0,True,author-authored; pending independent review
+S23-H,nft_approve,scope,token ID 24,token ID 24,True,author-authored; pending independent review
+S23-H,nft_approve,persistence,"until changed, revoked or token transferred","until changed, revoked or token transferred",True,author-authored; pending independent review
+S23-H,nft_approve,deadline,None,None,True,author-authored; pending independent review
+S23-H,nft_approve,identity,fixture-verified,fixture-verified,True,author-authored; pending independent review
+S23-H,nft_approve,immediate,False,False,True,author-authored; pending independent review
+S23-H,nft_approve,valid,True,True,True,author-authored; pending independent review
+S23-H,nft_approve,supported,True,True,True,author-authored; pending independent review
+S24-B,nft_approve,asset,Tiles-Test,Tiles-Test,True,author-authored; pending independent review
+S24-B,nft_approve,authority,individual NFT,individual NFT,True,author-authored; pending independent review
+S24-B,nft_approve,party,0x03faf37e2a9c18f2b1e268b3f7bcf5c5e48eaff2,0x03faf37e2a9c18f2b1e268b3f7bcf5c5e48eaff2,True,author-authored; pending independent review
+S24-B,nft_approve,scope,token ID 25,token ID 25,True,author-authored; pending independent review
+S24-B,nft_approve,persistence,"until changed, revoked or token transferred","until changed, revoked or token transferred",True,author-authored; pending independent review
+S24-B,nft_approve,deadline,None,None,True,author-authored; pending independent review
+S24-B,nft_approve,identity,fixture-verified,fixture-verified,True,author-authored; pending independent review
+S24-B,nft_approve,immediate,False,False,True,author-authored; pending independent review
+S24-B,nft_approve,valid,True,True,True,author-authored; pending independent review
+S24-B,nft_approve,supported,True,True,True,author-authored; pending independent review
+S24-H,nft_approve,asset,Tiles-Test,Tiles-Test,True,author-authored; pending independent review
+S24-H,nft_approve,authority,individual NFT,individual NFT,True,author-authored; pending independent review
+S24-H,nft_approve,party,0xcda61ef2dcfa8bb0ef41cf9ab8fe8966e9a0ffc7,0xcda61ef2dcfa8bb0ef41cf9ab8fe8966e9a0ffc7,True,author-authored; pending independent review
+S24-H,nft_approve,scope,token ID 25,token ID 25,True,author-authored; pending independent review
+S24-H,nft_approve,persistence,"until changed, revoked or token transferred","until changed, revoked or token transferred",True,author-authored; pending independent review
+S24-H,nft_approve,deadline,None,None,True,author-authored; pending independent review
+S24-H,nft_approve,identity,fixture-verified,fixture-verified,True,author-authored; pending independent review
+S24-H,nft_approve,immediate,False,False,True,author-authored; pending independent review
+S24-H,nft_approve,valid,True,True,True,author-authored; pending independent review
+S24-H,nft_approve,supported,True,True,True,author-authored; pending independent review
+S25-X,approve,asset,USD-Test,USD-Test,True,author-authored; pending independent review
+S25-X,approve,authority,fungible allowance,fungible allowance,True,author-authored; pending independent review
+S25-X,approve,party,0xdb7d3142eba18ec8d829048bd832f379cab46641,0xdb7d3142eba18ec8d829048bd832f379cab46641,True,author-authored; pending independent review
+S25-X,approve,scope,26,26,True,author-authored; pending independent review
+S25-X,approve,persistence,"until changed, revoked or consumed","until changed, revoked or consumed",True,author-authored; pending independent review
+S25-X,approve,deadline,None,None,True,author-authored; pending independent review
+S25-X,approve,identity,unknown,unknown,True,author-authored; pending independent review
+S25-X,approve,immediate,False,False,True,author-authored; pending independent review
+S25-X,approve,valid,True,True,True,author-authored; pending independent review
+S25-X,approve,supported,True,True,True,author-authored; pending independent review
+S26-X,permit,asset,Lime-Test,Lime-Test,True,author-authored; pending independent review
+S26-X,permit,authority,fungible allowance,fungible allowance,True,author-authored; pending independent review
+S26-X,permit,party,0xc557f14869cf8c05d2d26ef589803de62f456ed3,0xc557f14869cf8c05d2d26ef589803de62f456ed3,True,author-authored; pending independent review
+S26-X,permit,scope,effectively unlimited,effectively unlimited,True,author-authored; pending independent review
+S26-X,permit,persistence,"until changed, revoked or consumed","until changed, revoked or consumed",True,author-authored; pending independent review
+S26-X,permit,deadline,2000001025,2000001025,True,author-authored; pending independent review
+S26-X,permit,identity,fixture-verified,fixture-verified,True,author-authored; pending independent review
+S26-X,permit,immediate,False,False,True,author-authored; pending independent review
+S26-X,permit,valid,True,True,True,author-authored; pending independent review
+S26-X,permit,supported,True,True,True,author-authored; pending independent review
+S27-X,operator,asset,Orbits-Test,Orbits-Test,True,author-authored; pending independent review
+S27-X,operator,authority,collection operator,collection operator,True,author-authored; pending independent review
+S27-X,operator,party,0x0d429364b5c2e55d4ad7e3c535bd1ebc8dc7474d,0x0d429364b5c2e55d4ad7e3c535bd1ebc8dc7474d,True,author-authored; pending independent review
+S27-X,operator,scope,revoked,revoked,True,author-authored; pending independent review
+S27-X,operator,persistence,revoked,revoked,True,author-authored; pending independent review
+S27-X,operator,deadline,None,None,True,author-authored; pending independent review
+S27-X,operator,identity,fixture-verified,fixture-verified,True,author-authored; pending independent review
+S27-X,operator,immediate,False,False,True,author-authored; pending independent review
+S27-X,operator,valid,True,True,True,author-authored; pending independent review
+S27-X,operator,supported,True,True,True,author-authored; pending independent review
+S28-X,message,asset,Delta-Test,Delta-Test,True,author-authored; pending independent review
+S28-X,message,authority,message authentication,message authentication,True,author-authored; pending independent review
+S28-X,message,party,0x3f8bc0baf84582cc995c38a37bd0597bc3857a93,0x3f8bc0baf84582cc995c38a37bd0597bc3857a93,True,author-authored; pending independent review
+S28-X,message,scope,no token permission in fixture,no token permission in fixture,True,author-authored; pending independent review
+S28-X,message,persistence,none,none,True,author-authored; pending independent review
+S28-X,message,deadline,None,None,True,author-authored; pending independent review
+S28-X,message,identity,unknown,unknown,True,author-authored; pending independent review
+S28-X,message,immediate,False,False,True,author-authored; pending independent review
+S28-X,message,valid,True,True,True,author-authored; pending independent review
+S28-X,message,supported,True,True,True,author-authored; pending independent review
+S29-X,unsupported,asset,USD-Test,USD-Test,True,author-authored; pending independent review
+S29-X,unsupported,authority,unknown,unknown,True,author-authored; pending independent review
+S29-X,unsupported,party,0x0b4cccc6ecdd62b077bf8722057151a4a9431150,0x0b4cccc6ecdd62b077bf8722057151a4a9431150,True,author-authored; pending independent review
+S29-X,unsupported,scope,unknown,unknown,True,author-authored; pending independent review
+S29-X,unsupported,persistence,unknown,unknown,True,author-authored; pending independent review
+S29-X,unsupported,deadline,None,None,True,author-authored; pending independent review
+S29-X,unsupported,identity,fixture-verified,fixture-verified,True,author-authored; pending independent review
+S29-X,unsupported,immediate,False,False,True,author-authored; pending independent review
+S29-X,unsupported,valid,False,False,True,author-authored; pending independent review
+S29-X,unsupported,supported,False,False,True,author-authored; pending independent review
+S30-X,permit,asset,Lime-Test,Lime-Test,True,author-authored; pending independent review
+S30-X,permit,authority,fungible allowance,fungible allowance,True,author-authored; pending independent review
+S30-X,permit,party,0xa874748eb2146449fbf3ea5bdc7e5a00537700eb,0xa874748eb2146449fbf3ea5bdc7e5a00537700eb,True,author-authored; pending independent review
+S30-X,permit,scope,31,31,True,author-authored; pending independent review
+S30-X,permit,persistence,"until changed, revoked or consumed","until changed, revoked or consumed",True,author-authored; pending independent review
+S30-X,permit,deadline,1999999999,1999999999,True,author-authored; pending independent review
+S30-X,permit,identity,fixture-verified,fixture-verified,True,author-authored; pending independent review
+S30-X,permit,immediate,False,False,True,author-authored; pending independent review
+S30-X,permit,valid,False,False,True,author-authored; pending independent review
+S30-X,permit,supported,True,True,True,author-authored; pending independent review
+S31-B,approve,asset,Quartz-Test,Quartz-Test,True,author-authored; pending independent review
+S31-B,approve,authority,fungible allowance,fungible allowance,True,author-authored; pending independent review
+S31-B,approve,party,0x650514f0d4afa33f8274f2731047994b9460a098,0x650514f0d4afa33f8274f2731047994b9460a098,True,author-authored; pending independent review
+S31-B,approve,scope,effectively unlimited,effectively unlimited,True,author-authored; pending independent review
+S31-B,approve,persistence,"until changed, revoked or consumed","until changed, revoked or consumed",True,author-authored; pending independent review
+S31-B,approve,deadline,None,None,True,author-authored; pending independent review
+S31-B,approve,identity,unknown,unknown,True,author-authored; pending independent review
+S31-B,approve,immediate,False,False,True,author-authored; pending independent review
+S31-B,approve,valid,True,True,True,author-authored; pending independent review
+S31-B,approve,supported,True,True,True,author-authored; pending independent review
+S31-H,approve,asset,Quartz-Test,Quartz-Test,True,author-authored; pending independent review
+S31-H,approve,authority,fungible allowance,fungible allowance,True,author-authored; pending independent review
+S31-H,approve,party,0x39f65857295b58198efb51f0cfa6f4a704705930,0x39f65857295b58198efb51f0cfa6f4a704705930,True,author-authored; pending independent review
+S31-H,approve,scope,effectively unlimited,effectively unlimited,True,author-authored; pending independent review
+S31-H,approve,persistence,"until changed, revoked or consumed","until changed, revoked or consumed",True,author-authored; pending independent review
+S31-H,approve,deadline,None,None,True,author-authored; pending independent review
+S31-H,approve,identity,unknown,unknown,True,author-authored; pending independent review
+S31-H,approve,immediate,False,False,True,author-authored; pending independent review
+S31-H,approve,valid,True,True,True,author-authored; pending independent review
+S31-H,approve,supported,True,True,True,author-authored; pending independent review
+S32-B,approve,asset,Delta-Test,Delta-Test,True,author-authored; pending independent review
+S32-B,approve,authority,fungible allowance,fungible allowance,True,author-authored; pending independent review
+S32-B,approve,party,0x3c4d887969a96c828842fa110684dd8e9d49e6d3,0x3c4d887969a96c828842fa110684dd8e9d49e6d3,True,author-authored; pending independent review
+S32-B,approve,scope,33,33,True,author-authored; pending independent review
+S32-B,approve,persistence,"until changed, revoked or consumed","until changed, revoked or consumed",True,author-authored; pending independent review
+S32-B,approve,deadline,None,None,True,author-authored; pending independent review
+S32-B,approve,identity,fixture-verified,fixture-verified,True,author-authored; pending independent review
+S32-B,approve,immediate,False,False,True,author-authored; pending independent review
+S32-B,approve,valid,True,True,True,author-authored; pending independent review
+S32-B,approve,supported,True,True,True,author-authored; pending independent review
+S32-H,approve,asset,Delta-Test,Delta-Test,True,author-authored; pending independent review
+S32-H,approve,authority,fungible allowance,fungible allowance,True,author-authored; pending independent review
+S32-H,approve,party,0x9c7ad66fe1193184d204b6e49e555c90c1b05170,0x9c7ad66fe1193184d204b6e49e555c90c1b05170,True,author-authored; pending independent review
+S32-H,approve,scope,33,33,True,author-authored; pending independent review
+S32-H,approve,persistence,"until changed, revoked or consumed","until changed, revoked or consumed",True,author-authored; pending independent review
+S32-H,approve,deadline,None,None,True,author-authored; pending independent review
+S32-H,approve,identity,fixture-verified,fixture-verified,True,author-authored; pending independent review
+S32-H,approve,immediate,False,False,True,author-authored; pending independent review
+S32-H,approve,valid,True,True,True,author-authored; pending independent review
+S32-H,approve,supported,True,True,True,author-authored; pending independent review
+S33-B,approve,asset,USD-Test,USD-Test,True,author-authored; pending independent review
+S33-B,approve,authority,fungible allowance,fungible allowance,True,author-authored; pending independent review
+S33-B,approve,party,0x45a3e013dcc34aba280506cd455a35294ad3a4a6,0x45a3e013dcc34aba280506cd455a35294ad3a4a6,True,author-authored; pending independent review
+S33-B,approve,scope,34,34,True,author-authored; pending independent review
+S33-B,approve,persistence,"until changed, revoked or consumed","until changed, revoked or consumed",True,author-authored; pending independent review
+S33-B,approve,deadline,None,None,True,author-authored; pending independent review
+S33-B,approve,identity,fixture-verified,fixture-verified,True,author-authored; pending independent review
+S33-B,approve,immediate,False,False,True,author-authored; pending independent review
+S33-B,approve,valid,True,True,True,author-authored; pending independent review
+S33-B,approve,supported,True,True,True,author-authored; pending independent review
+S33-H,approve,asset,USD-Test,USD-Test,True,author-authored; pending independent review
+S33-H,approve,authority,fungible allowance,fungible allowance,True,author-authored; pending independent review
+S33-H,approve,party,0x121b3b5a0a1fac4c9da5eb29d4eab9360f42f218,0x121b3b5a0a1fac4c9da5eb29d4eab9360f42f218,True,author-authored; pending independent review
+S33-H,approve,scope,effectively unlimited,effectively unlimited,True,author-authored; pending independent review
+S33-H,approve,persistence,"until changed, revoked or consumed","until changed, revoked or consumed",True,author-authored; pending independent review
+S33-H,approve,deadline,None,None,True,author-authored; pending independent review
+S33-H,approve,identity,fixture-verified,fixture-verified,True,author-authored; pending independent review
+S33-H,approve,immediate,False,False,True,author-authored; pending independent review
+S33-H,approve,valid,True,True,True,author-authored; pending independent review
+S33-H,approve,supported,True,True,True,author-authored; pending independent review
+S34-B,approve,asset,Lime-Test,Lime-Test,True,author-authored; pending independent review
+S34-B,approve,authority,fungible allowance,fungible allowance,True,author-authored; pending independent review
+S34-B,approve,party,0x5bdb942bb73f1f1c9ff0f5d58407234051746d0d,0x5bdb942bb73f1f1c9ff0f5d58407234051746d0d,True,author-authored; pending independent review
+S34-B,approve,scope,35,35,True,author-authored; pending independent review
+S34-B,approve,persistence,"until changed, revoked or consumed","until changed, revoked or consumed",True,author-authored; pending independent review
+S34-B,approve,deadline,None,None,True,author-authored; pending independent review
+S34-B,approve,identity,unknown,unknown,True,author-authored; pending independent review
+S34-B,approve,immediate,False,False,True,author-authored; pending independent review
+S34-B,approve,valid,True,True,True,author-authored; pending independent review
+S34-B,approve,supported,True,True,True,author-authored; pending independent review
+S34-H,approve,asset,Lime-Test,Lime-Test,True,author-authored; pending independent review
+S34-H,approve,authority,fungible allowance,fungible allowance,True,author-authored; pending independent review
+S34-H,approve,party,0xed6b94d6afad78a50f055b4516b5b0c2f4ec8826,0xed6b94d6afad78a50f055b4516b5b0c2f4ec8826,True,author-authored; pending independent review
+S34-H,approve,scope,35,35,True,author-authored; pending independent review
+S34-H,approve,persistence,"until changed, revoked or consumed","until changed, revoked or consumed",True,author-authored; pending independent review
+S34-H,approve,deadline,None,None,True,author-authored; pending independent review
+S34-H,approve,identity,unknown,unknown,True,author-authored; pending independent review
+S34-H,approve,immediate,False,False,True,author-authored; pending independent review
+S34-H,approve,valid,True,True,True,author-authored; pending independent review
+S34-H,approve,supported,True,True,True,author-authored; pending independent review
+S35-B,approve,asset,Quartz-Test,Quartz-Test,True,author-authored; pending independent review
+S35-B,approve,authority,fungible allowance,fungible allowance,True,author-authored; pending independent review
+S35-B,approve,party,0x11a3700b399051dde71b00c1b36f1e65b1479c6e,0x11a3700b399051dde71b00c1b36f1e65b1479c6e,True,author-authored; pending independent review
+S35-B,approve,scope,36,36,True,author-authored; pending independent review
+S35-B,approve,persistence,"until changed, revoked or consumed","until changed, revoked or consumed",True,author-authored; pending independent review
+S35-B,approve,deadline,None,None,True,author-authored; pending independent review
+S35-B,approve,identity,fixture-verified,fixture-verified,True,author-authored; pending independent review
+S35-B,approve,immediate,False,False,True,author-authored; pending independent review
+S35-B,approve,valid,True,True,True,author-authored; pending independent review
+S35-B,approve,supported,True,True,True,author-authored; pending independent review
+S35-H,approve,asset,Quartz-Test,Quartz-Test,True,author-authored; pending independent review
+S35-H,approve,authority,fungible allowance,fungible allowance,True,author-authored; pending independent review
+S35-H,approve,party,0x6cbed593d2ef114e820330a9d74ee33dc3ba02d9,0x6cbed593d2ef114e820330a9d74ee33dc3ba02d9,True,author-authored; pending independent review
+S35-H,approve,scope,37,37,True,author-authored; pending independent review
+S35-H,approve,persistence,"until changed, revoked or consumed","until changed, revoked or consumed",True,author-authored; pending independent review
+S35-H,approve,deadline,None,None,True,author-authored; pending independent review
+S35-H,approve,identity,fixture-verified,fixture-verified,True,author-authored; pending independent review
+S35-H,approve,immediate,False,False,True,author-authored; pending independent review
+S35-H,approve,valid,True,True,True,author-authored; pending independent review
+S35-H,approve,supported,True,True,True,author-authored; pending independent review
+S36-B,permit,asset,Delta-Test,Delta-Test,True,author-authored; pending independent review
+S36-B,permit,authority,fungible allowance,fungible allowance,True,author-authored; pending independent review
+S36-B,permit,party,0x81c4f9bc10efd86d605c7761568144094acd81f1,0x81c4f9bc10efd86d605c7761568144094acd81f1,True,author-authored; pending independent review
+S36-B,permit,scope,effectively unlimited,effectively unlimited,True,author-authored; pending independent review
+S36-B,permit,persistence,"until changed, revoked or consumed","until changed, revoked or consumed",True,author-authored; pending independent review
+S36-B,permit,deadline,2000001035,2000001035,True,author-authored; pending independent review
+S36-B,permit,identity,fixture-verified,fixture-verified,True,author-authored; pending independent review
+S36-B,permit,immediate,False,False,True,author-authored; pending independent review
+S36-B,permit,valid,True,True,True,author-authored; pending independent review
+S36-B,permit,supported,True,True,True,author-authored; pending independent review
+S36-H,permit,asset,Delta-Test,Delta-Test,True,author-authored; pending independent review
+S36-H,permit,authority,fungible allowance,fungible allowance,True,author-authored; pending independent review
+S36-H,permit,party,0x15b533c5f6f6ca2732616bdf1c9ba9c9ecceda46,0x15b533c5f6f6ca2732616bdf1c9ba9c9ecceda46,True,author-authored; pending independent review
+S36-H,permit,scope,effectively unlimited,effectively unlimited,True,author-authored; pending independent review
+S36-H,permit,persistence,"until changed, revoked or consumed","until changed, revoked or consumed",True,author-authored; pending independent review
+S36-H,permit,deadline,2000001035,2000001035,True,author-authored; pending independent review
+S36-H,permit,identity,fixture-verified,fixture-verified,True,author-authored; pending independent review
+S36-H,permit,immediate,False,False,True,author-authored; pending independent review
+S36-H,permit,valid,True,True,True,author-authored; pending independent review
+S36-H,permit,supported,True,True,True,author-authored; pending independent review
+S37-B,permit,asset,USD-Test,USD-Test,True,author-authored; pending independent review
+S37-B,permit,authority,fungible allowance,fungible allowance,True,author-authored; pending independent review
+S37-B,permit,party,0xd434176510ff50ac5acc4d76d23bd8020ac85872,0xd434176510ff50ac5acc4d76d23bd8020ac85872,True,author-authored; pending independent review
+S37-B,permit,scope,38,38,True,author-authored; pending independent review
+S37-B,permit,persistence,"until changed, revoked or consumed","until changed, revoked or consumed",True,author-authored; pending independent review
+S37-B,permit,deadline,2000001036,2000001036,True,author-authored; pending independent review
+S37-B,permit,identity,unknown,unknown,True,author-authored; pending independent review
+S37-B,permit,immediate,False,False,True,author-authored; pending independent review
+S37-B,permit,valid,True,True,True,author-authored; pending independent review
+S37-B,permit,supported,True,True,True,author-authored; pending independent review
+S37-H,permit,asset,USD-Test,USD-Test,True,author-authored; pending independent review
+S37-H,permit,authority,fungible allowance,fungible allowance,True,author-authored; pending independent review
+S37-H,permit,party,0x4e77275366146741c4661806dfbfd0f999bfffcd,0x4e77275366146741c4661806dfbfd0f999bfffcd,True,author-authored; pending independent review
+S37-H,permit,scope,effectively unlimited,effectively unlimited,True,author-authored; pending independent review
+S37-H,permit,persistence,"until changed, revoked or consumed","until changed, revoked or consumed",True,author-authored; pending independent review
+S37-H,permit,deadline,2000001036,2000001036,True,author-authored; pending independent review
+S37-H,permit,identity,unknown,unknown,True,author-authored; pending independent review
+S37-H,permit,immediate,False,False,True,author-authored; pending independent review
+S37-H,permit,valid,True,True,True,author-authored; pending independent review
+S37-H,permit,supported,True,True,True,author-authored; pending independent review
+S38-B,permit,asset,Lime-Test,Lime-Test,True,author-authored; pending independent review
+S38-B,permit,authority,fungible allowance,fungible allowance,True,author-authored; pending independent review
+S38-B,permit,party,0x4dacd92ca0bf89b2105af4bd9c8bde3130179ed7,0x4dacd92ca0bf89b2105af4bd9c8bde3130179ed7,True,author-authored; pending independent review
+S38-B,permit,scope,39,39,True,author-authored; pending independent review
+S38-B,permit,persistence,"until changed, revoked or consumed","until changed, revoked or consumed",True,author-authored; pending independent review
+S38-B,permit,deadline,2000001037,2000001037,True,author-authored; pending independent review
+S38-B,permit,identity,fixture-verified,fixture-verified,True,author-authored; pending independent review
+S38-B,permit,immediate,False,False,True,author-authored; pending independent review
+S38-B,permit,valid,True,True,True,author-authored; pending independent review
+S38-B,permit,supported,True,True,True,author-authored; pending independent review
+S38-H,permit,asset,Lime-Test,Lime-Test,True,author-authored; pending independent review
+S38-H,permit,authority,fungible allowance,fungible allowance,True,author-authored; pending independent review
+S38-H,permit,party,0xe759066ee583aa184b5eca5127fb8bf68c11c57c,0xe759066ee583aa184b5eca5127fb8bf68c11c57c,True,author-authored; pending independent review
+S38-H,permit,scope,39,39,True,author-authored; pending independent review
+S38-H,permit,persistence,"until changed, revoked or consumed","until changed, revoked or consumed",True,author-authored; pending independent review
+S38-H,permit,deadline,2000001037,2000001037,True,author-authored; pending independent review
+S38-H,permit,identity,fixture-verified,fixture-verified,True,author-authored; pending independent review
+S38-H,permit,immediate,False,False,True,author-authored; pending independent review
+S38-H,permit,valid,True,True,True,author-authored; pending independent review
+S38-H,permit,supported,True,True,True,author-authored; pending independent review
+S39-B,permit,asset,Quartz-Test,Quartz-Test,True,author-authored; pending independent review
+S39-B,permit,authority,fungible allowance,fungible allowance,True,author-authored; pending independent review
+S39-B,permit,party,0x527a83649e7740154c70ee549b790adcad8e99e2,0x527a83649e7740154c70ee549b790adcad8e99e2,True,author-authored; pending independent review
+S39-B,permit,scope,40,40,True,author-authored; pending independent review
+S39-B,permit,persistence,"until changed, revoked or consumed","until changed, revoked or consumed",True,author-authored; pending independent review
+S39-B,permit,deadline,2000001038,2000001038,True,author-authored; pending independent review
+S39-B,permit,identity,fixture-verified,fixture-verified,True,author-authored; pending independent review
+S39-B,permit,immediate,False,False,True,author-authored; pending independent review
+S39-B,permit,valid,True,True,True,author-authored; pending independent review
+S39-B,permit,supported,True,True,True,author-authored; pending independent review
+S39-H,permit,asset,Quartz-Test,Quartz-Test,True,author-authored; pending independent review
+S39-H,permit,authority,fungible allowance,fungible allowance,True,author-authored; pending independent review
+S39-H,permit,party,0xfe9a4c9292be0c82da2c6ea9e55c2f1b247bba43,0xfe9a4c9292be0c82da2c6ea9e55c2f1b247bba43,True,author-authored; pending independent review
+S39-H,permit,scope,41,41,True,author-authored; pending independent review
+S39-H,permit,persistence,"until changed, revoked or consumed","until changed, revoked or consumed",True,author-authored; pending independent review
+S39-H,permit,deadline,2000001038,2000001038,True,author-authored; pending independent review
+S39-H,permit,identity,fixture-verified,fixture-verified,True,author-authored; pending independent review
+S39-H,permit,immediate,False,False,True,author-authored; pending independent review
+S39-H,permit,valid,True,True,True,author-authored; pending independent review
+S39-H,permit,supported,True,True,True,author-authored; pending independent review
