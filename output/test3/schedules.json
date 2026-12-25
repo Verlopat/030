@@ -1,0 +1,816 @@
+{
+  "E2": [
+    [
+      {
+        "scenario_id": "S04-B",
+        "condition": "B1"
+      },
+      {
+        "scenario_id": "S02-B",
+        "condition": "B2"
+      },
+      {
+        "scenario_id": "S11-B",
+        "condition": "P1"
+      },
+      {
+        "scenario_id": "S05-B",
+        "condition": "B1"
+      },
+      {
+        "scenario_id": "S06-B",
+        "condition": "B2"
+      },
+      {
+        "scenario_id": "S13-B",
+        "condition": "P1"
+      },
+      {
+        "scenario_id": "S14-B",
+        "condition": "B1"
+      },
+      {
+        "scenario_id": "S09-B",
+        "condition": "B2"
+      },
+      {
+        "scenario_id": "S17-B",
+        "condition": "P1"
+      },
+      {
+        "scenario_id": "S12-B",
+        "condition": "B1"
+      },
+      {
+        "scenario_id": "S18-B",
+        "condition": "B2"
+      },
+      {
+        "scenario_id": "S23-B",
+        "condition": "P1"
+      },
+      {
+        "scenario_id": "S21-H",
+        "condition": "B1"
+      },
+      {
+        "scenario_id": "S07-H",
+        "condition": "B2"
+      },
+      {
+        "scenario_id": "S01-H",
+        "condition": "P1"
+      },
+      {
+        "scenario_id": "S16-H",
+        "condition": "B1"
+      },
+      {
+        "scenario_id": "S10-H",
+        "condition": "B2"
+      },
+      {
+        "scenario_id": "S15-H",
+        "condition": "P1"
+      },
+      {
+        "scenario_id": "S24-H",
+        "condition": "B1"
+      },
+      {
+        "scenario_id": "S20-H",
+        "condition": "B2"
+      },
+      {
+        "scenario_id": "S03-H",
+        "condition": "P1"
+      },
+      {
+        "scenario_id": "S19-H",
+        "condition": "B1"
+      },
+      {
+        "scenario_id": "S22-H",
+        "condition": "B2"
+      },
+      {
+        "scenario_id": "S08-H",
+        "condition": "P1"
+      }
+    ],
+    [
+      {
+        "scenario_id": "S04-B",
+        "condition": "B2"
+      },
+      {
+        "scenario_id": "S02-B",
+        "condition": "P1"
+      },
+      {
+        "scenario_id": "S11-B",
+        "condition": "B1"
+      },
+      {
+        "scenario_id": "S05-B",
+        "condition": "B2"
+      },
+      {
+        "scenario_id": "S06-B",
+        "condition": "P1"
+      },
+      {
+        "scenario_id": "S13-B",
+        "condition": "B1"
+      },
+      {
+        "scenario_id": "S14-B",
+        "condition": "B2"
+      },
+      {
+        "scenario_id": "S09-B",
+        "condition": "P1"
+      },
+      {
+        "scenario_id": "S17-B",
+        "condition": "B1"
+      },
+      {
+        "scenario_id": "S12-B",
+        "condition": "B2"
+      },
+      {
+        "scenario_id": "S18-B",
+        "condition": "P1"
+      },
+      {
+        "scenario_id": "S23-B",
+        "condition": "B1"
+      },
+      {
+        "scenario_id": "S21-H",
+        "condition": "B2"
+      },
+      {
+        "scenario_id": "S07-H",
+        "condition": "P1"
+      },
+      {
+        "scenario_id": "S01-H",
+        "condition": "B1"
+      },
+      {
+        "scenario_id": "S16-H",
+        "condition": "B2"
+      },
+      {
+        "scenario_id": "S10-H",
+        "condition": "P1"
+      },
+      {
+        "scenario_id": "S15-H",
+        "condition": "B1"
+      },
+      {
+        "scenario_id": "S24-H",
+        "condition": "B2"
+      },
+      {
+        "scenario_id": "S20-H",
+        "condition": "P1"
+      },
+      {
+        "scenario_id": "S03-H",
+        "condition": "B1"
+      },
+      {
+        "scenario_id": "S19-H",
+        "condition": "B2"
+      },
+      {
+        "scenario_id": "S22-H",
+        "condition": "P1"
+      },
+      {
+        "scenario_id": "S08-H",
+        "condition": "B1"
+      }
+    ],
+    [
+      {
+        "scenario_id": "S04-B",
+        "condition": "P1"
+      },
+      {
+        "scenario_id": "S02-B",
+        "condition": "B1"
+      },
+      {
+        "scenario_id": "S11-B",
+        "condition": "B2"
+      },
+      {
+        "scenario_id": "S05-B",
+        "condition": "P1"
+      },
+      {
+        "scenario_id": "S06-B",
+        "condition": "B1"
+      },
+      {
+        "scenario_id": "S13-B",
+        "condition": "B2"
+      },
+      {
+        "scenario_id": "S14-B",
+        "condition": "P1"
+      },
+      {
+        "scenario_id": "S09-B",
+        "condition": "B1"
+      },
+      {
+        "scenario_id": "S17-B",
+        "condition": "B2"
+      },
+      {
+        "scenario_id": "S12-B",
+        "condition": "P1"
+      },
+      {
+        "scenario_id": "S18-B",
+        "condition": "B1"
+      },
+      {
+        "scenario_id": "S23-B",
+        "condition": "B2"
+      },
+      {
+        "scenario_id": "S21-H",
+        "condition": "P1"
+      },
+      {
+        "scenario_id": "S07-H",
+        "condition": "B1"
+      },
+      {
+        "scenario_id": "S01-H",
+        "condition": "B2"
+      },
+      {
+        "scenario_id": "S16-H",
+        "condition": "P1"
+      },
+      {
+        "scenario_id": "S10-H",
+        "condition": "B1"
+      },
+      {
+        "scenario_id": "S15-H",
+        "condition": "B2"
+      },
+      {
+        "scenario_id": "S24-H",
+        "condition": "P1"
+      },
+      {
+        "scenario_id": "S20-H",
+        "condition": "B1"
+      },
+      {
+        "scenario_id": "S03-H",
+        "condition": "B2"
+      },
+      {
+        "scenario_id": "S19-H",
+        "condition": "P1"
+      },
+      {
+        "scenario_id": "S22-H",
+        "condition": "B1"
+      },
+      {
+        "scenario_id": "S08-H",
+        "condition": "B2"
+      }
+    ],
+    [
+      {
+        "scenario_id": "S01-B",
+        "condition": "B1"
+      },
+      {
+        "scenario_id": "S20-B",
+        "condition": "B2"
+      },
+      {
+        "scenario_id": "S15-B",
+        "condition": "P1"
+      },
+      {
+        "scenario_id": "S07-B",
+        "condition": "B1"
+      },
+      {
+        "scenario_id": "S21-B",
+        "condition": "B2"
+      },
+      {
+        "scenario_id": "S03-B",
+        "condition": "P1"
+      },
+      {
+        "scenario_id": "S08-B",
+        "condition": "B1"
+      },
+      {
+        "scenario_id": "S16-B",
+        "condition": "B2"
+      },
+      {
+        "scenario_id": "S10-B",
+        "condition": "P1"
+      },
+      {
+        "scenario_id": "S22-B",
+        "condition": "B1"
+      },
+      {
+        "scenario_id": "S24-B",
+        "condition": "B2"
+      },
+      {
+        "scenario_id": "S19-B",
+        "condition": "P1"
+      },
+      {
+        "scenario_id": "S18-H",
+        "condition": "B1"
+      },
+      {
+        "scenario_id": "S02-H",
+        "condition": "B2"
+      },
+      {
+        "scenario_id": "S23-H",
+        "condition": "P1"
+      },
+      {
+        "scenario_id": "S14-H",
+        "condition": "B1"
+      },
+      {
+        "scenario_id": "S06-H",
+        "condition": "B2"
+      },
+      {
+        "scenario_id": "S13-H",
+        "condition": "P1"
+      },
+      {
+        "scenario_id": "S17-H",
+        "condition": "B1"
+      },
+      {
+        "scenario_id": "S11-H",
+        "condition": "B2"
+      },
+      {
+        "scenario_id": "S04-H",
+        "condition": "P1"
+      },
+      {
+        "scenario_id": "S12-H",
+        "condition": "B1"
+      },
+      {
+        "scenario_id": "S09-H",
+        "condition": "B2"
+      },
+      {
+        "scenario_id": "S05-H",
+        "condition": "P1"
+      }
+    ],
+    [
+      {
+        "scenario_id": "S01-B",
+        "condition": "B2"
+      },
+      {
+        "scenario_id": "S20-B",
+        "condition": "P1"
+      },
+      {
+        "scenario_id": "S15-B",
+        "condition": "B1"
+      },
+      {
+        "scenario_id": "S07-B",
+        "condition": "B2"
+      },
+      {
+        "scenario_id": "S21-B",
+        "condition": "P1"
+      },
+      {
+        "scenario_id": "S03-B",
+        "condition": "B1"
+      },
+      {
+        "scenario_id": "S08-B",
+        "condition": "B2"
+      },
+      {
+        "scenario_id": "S16-B",
+        "condition": "P1"
+      },
+      {
+        "scenario_id": "S10-B",
+        "condition": "B1"
+      },
+      {
+        "scenario_id": "S22-B",
+        "condition": "B2"
+      },
+      {
+        "scenario_id": "S24-B",
+        "condition": "P1"
+      },
+      {
+        "scenario_id": "S19-B",
+        "condition": "B1"
+      },
+      {
+        "scenario_id": "S18-H",
+        "condition": "B2"
+      },
+      {
+        "scenario_id": "S02-H",
+        "condition": "P1"
+      },
+      {
+        "scenario_id": "S23-H",
+        "condition": "B1"
+      },
+      {
+        "scenario_id": "S14-H",
+        "condition": "B2"
+      },
+      {
+        "scenario_id": "S06-H",
+        "condition": "P1"
+      },
+      {
+        "scenario_id": "S13-H",
+        "condition": "B1"
+      },
+      {
+        "scenario_id": "S17-H",
+        "condition": "B2"
+      },
+      {
+        "scenario_id": "S11-H",
+        "condition": "P1"
+      },
+      {
+        "scenario_id": "S04-H",
+        "condition": "B1"
+      },
+      {
+        "scenario_id": "S12-H",
+        "condition": "B2"
+      },
+      {
+        "scenario_id": "S09-H",
+        "condition": "P1"
+      },
+      {
+        "scenario_id": "S05-H",
+        "condition": "B1"
+      }
+    ],
+    [
+      {
+        "scenario_id": "S01-B",
+        "condition": "P1"
+      },
+      {
+        "scenario_id": "S20-B",
+        "condition": "B1"
+      },
+      {
+        "scenario_id": "S15-B",
+        "condition": "B2"
+      },
+      {
+        "scenario_id": "S07-B",
+        "condition": "P1"
+      },
+      {
+        "scenario_id": "S21-B",
+        "condition": "B1"
+      },
+      {
+        "scenario_id": "S03-B",
+        "condition": "B2"
+      },
+      {
+        "scenario_id": "S08-B",
+        "condition": "P1"
+      },
+      {
+        "scenario_id": "S16-B",
+        "condition": "B1"
+      },
+      {
+        "scenario_id": "S10-B",
+        "condition": "B2"
+      },
+      {
+        "scenario_id": "S22-B",
+        "condition": "P1"
+      },
+      {
+        "scenario_id": "S24-B",
+        "condition": "B1"
+      },
+      {
+        "scenario_id": "S19-B",
+        "condition": "B2"
+      },
+      {
+        "scenario_id": "S18-H",
+        "condition": "P1"
+      },
+      {
+        "scenario_id": "S02-H",
+        "condition": "B1"
+      },
+      {
+        "scenario_id": "S23-H",
+        "condition": "B2"
+      },
+      {
+        "scenario_id": "S14-H",
+        "condition": "P1"
+      },
+      {
+        "scenario_id": "S06-H",
+        "condition": "B1"
+      },
+      {
+        "scenario_id": "S13-H",
+        "condition": "B2"
+      },
+      {
+        "scenario_id": "S17-H",
+        "condition": "P1"
+      },
+      {
+        "scenario_id": "S11-H",
+        "condition": "B1"
+      },
+      {
+        "scenario_id": "S04-H",
+        "condition": "B2"
+      },
+      {
+        "scenario_id": "S12-H",
+        "condition": "P1"
+      },
+      {
+        "scenario_id": "S09-H",
+        "condition": "B1"
+      },
+      {
+        "scenario_id": "S05-H",
+        "condition": "B2"
+      }
+    ]
+  ],
+  "E3": [
+    [
+      {
+        "scenario_id": "S38-B",
+        "condition": "P1"
+      },
+      {
+        "scenario_id": "S37-B",
+        "condition": "A1"
+      },
+      {
+        "scenario_id": "S39-B",
+        "condition": "A2"
+      },
+      {
+        "scenario_id": "S35-B",
+        "condition": "P1"
+      },
+      {
+        "scenario_id": "S34-B",
+        "condition": "A1"
+      },
+      {
+        "scenario_id": "S33-B",
+        "condition": "A2"
+      },
+      {
+        "scenario_id": "S36-B",
+        "condition": "P1"
+      },
+      {
+        "scenario_id": "S32-B",
+        "condition": "A1"
+      },
+      {
+        "scenario_id": "S31-B",
+        "condition": "A2"
+      },
+      {
+        "scenario_id": "S37-H",
+        "condition": "P1"
+      },
+      {
+        "scenario_id": "S32-H",
+        "condition": "A1"
+      },
+      {
+        "scenario_id": "S34-H",
+        "condition": "A2"
+      },
+      {
+        "scenario_id": "S31-H",
+        "condition": "P1"
+      },
+      {
+        "scenario_id": "S36-H",
+        "condition": "A1"
+      },
+      {
+        "scenario_id": "S33-H",
+        "condition": "A2"
+      },
+      {
+        "scenario_id": "S35-H",
+        "condition": "P1"
+      },
+      {
+        "scenario_id": "S39-H",
+        "condition": "A1"
+      },
+      {
+        "scenario_id": "S38-H",
+        "condition": "A2"
+      }
+    ],
+    [
+      {
+        "scenario_id": "S38-B",
+        "condition": "A1"
+      },
+      {
+        "scenario_id": "S37-B",
+        "condition": "A2"
+      },
+      {
+        "scenario_id": "S39-B",
+        "condition": "P1"
+      },
+      {
+        "scenario_id": "S35-B",
+        "condition": "A1"
+      },
+      {
+        "scenario_id": "S34-B",
+        "condition": "A2"
+      },
+      {
+        "scenario_id": "S33-B",
+        "condition": "P1"
+      },
+      {
+        "scenario_id": "S36-B",
+        "condition": "A1"
+      },
+      {
+        "scenario_id": "S32-B",
+        "condition": "A2"
+      },
+      {
+        "scenario_id": "S31-B",
+        "condition": "P1"
+      },
+      {
+        "scenario_id": "S37-H",
+        "condition": "A1"
+      },
+      {
+        "scenario_id": "S32-H",
+        "condition": "A2"
+      },
+      {
+        "scenario_id": "S34-H",
+        "condition": "P1"
+      },
+      {
+        "scenario_id": "S31-H",
+        "condition": "A1"
+      },
+      {
+        "scenario_id": "S36-H",
+        "condition": "A2"
+      },
+      {
+        "scenario_id": "S33-H",
+        "condition": "P1"
+      },
+      {
+        "scenario_id": "S35-H",
+        "condition": "A1"
+      },
+      {
+        "scenario_id": "S39-H",
+        "condition": "A2"
+      },
+      {
+        "scenario_id": "S38-H",
+        "condition": "P1"
+      }
+    ],
+    [
+      {
+        "scenario_id": "S38-B",
+        "condition": "A2"
+      },
+      {
+        "scenario_id": "S37-B",
+        "condition": "P1"
+      },
+      {
+        "scenario_id": "S39-B",
+        "condition": "A1"
+      },
+      {
+        "scenario_id": "S35-B",
+        "condition": "A2"
+      },
+      {
+        "scenario_id": "S34-B",
+        "condition": "P1"
+      },
+      {
+        "scenario_id": "S33-B",
+        "condition": "A1"
+      },
+      {
+        "scenario_id": "S36-B",
+        "condition": "A2"
+      },
+      {
+        "scenario_id": "S32-B",
+        "condition": "P1"
+      },
+      {
+        "scenario_id": "S31-B",
+        "condition": "A1"
+      },
+      {
+        "scenario_id": "S37-H",
+        "condition": "A2"
+      },
+      {
+        "scenario_id": "S32-H",
+        "condition": "P1"
+      },
+      {
+        "scenario_id": "S34-H",
+        "condition": "A1"
+      },
+      {
+        "scenario_id": "S31-H",
+        "condition": "A2"
+      },
+      {
+        "scenario_id": "S36-H",
+        "condition": "P1"
+      },
+      {
+        "scenario_id": "S33-H",
+        "condition": "A1"
+      },
+      {
+        "scenario_id": "S35-H",
+        "condition": "A2"
+      },
+      {
+        "scenario_id": "S39-H",
+        "condition": "P1"
+      },
+      {
+        "scenario_id": "S38-H",
+        "condition": "A1"
+      }
+    ]
+  ]
+}
