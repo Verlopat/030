@@ -47,7 +47,7 @@ def run():
     return out
 def main():
     parser=argparse.ArgumentParser()
-    parser.add_argument('--serve',action='store_true');parser.add_argument('--collect',action='store_true');parser.add_argument('--analyze',action='store_true');parser.add_argument('--db',type=Path,default=Path('private/study.sqlite'));parser.add_argument('--port',type=int,default=8000)
+    parser.add_argument('--power',action='store_true');parser.add_argument('--serve',action='store_true');parser.add_argument('--collect',action='store_true');parser.add_argument('--analyze',action='store_true');parser.add_argument('--db',type=Path,default=Path('private/study.sqlite'));parser.add_argument('--port',type=int,default=8000)
     args=parser.parse_args()
     for k in ('OMP_NUM_THREADS','OPENBLAS_NUM_THREADS','MKL_NUM_THREADS'):os.environ.setdefault(k,'4')
     if args.collect and not args.serve:parser.error('--collect requires --serve')
@@ -59,6 +59,9 @@ def main():
         uvicorn.run(create_app(args.db,args.collect),host='127.0.0.1',port=args.port,access_log=False)
     else:
         out=run()
+        if args.power:
+            from power import simulate
+            print(f'{simulate(out/"planning_power.csv")} planning configurations')
         if args.analyze:
             if not args.db.is_file():parser.error('No study database; refusing fabricated observations')
             from analysis import analyze
