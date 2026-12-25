@@ -1,0 +1,51 @@
+# Consequence-centered simulated signing study
+
+A local deterministic explanation and controlled-study platform for fictional EVM signing requests. No wallet connections, real signatures, secrets or network-chain interactions. It does not infer arbitrary contract behavior.
+
+## Requirements and execution
+
+Python 3.12, Git, and the dependencies in requirements.txt. The verified host used Python 3.12.16; FastAPI is used rather than Flask because the runtime lacked Flask. Dependency pins are direct versions, not a fully resolved lock.
+
+```bash
+git clone https://github.com/Verlopat/030.git
+cd 030
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+python3 Main.py
+python3 -m unittest -v
+```
+
+The default run validates 72 authored fixtures (54 development, of which 48 are the balanced main set, plus 18 ablation). It produces an incrementing output/testN directory with field-level semantic comparisons, a 30-batch benchmark, schedules, environment and summary. The benchmark renders B1/B2/P1 for each of the 48 main scenarios after three warmups. RSS is Linux process high-water mark, not a separately measured process tree. Hosted power and thermal conditions are not controlled. The reference corpus is independently unreviewed: zero mismatches establishes internal consistency only. All fixtures are fictional.
+
+## Study UI
+
+```bash
+python3 Main.py --serve
+```
+
+Open http://127.0.0.1:8000. Collection is disabled by default. Before collecting real data, secure the applicable review determination, obtain independent semantic review, finalize the consent materials, verify all question/condition fidelity, complete the pilot, run a power analysis and freeze the protocol. Collection is local only; it is not a hardened public service. The included consent text is a generic starting point, not institutionally approved consent.
+
+To authorize local collection, set STUDY_REVIEW_APPROVED=yes and STUDY_INVITE_HASHES to comma-separated SHA-256 hashes of investigator-issued unique cryptographically random invite codes. Then execute `python3 Main.py --serve --collect`. Keep participant invitations separate from behavioral records. Do not commit the environment variables or database. E2 and E3 use randomized balanced schedule blocks; unique invitation codes prevent repeat use of one code, not duplicate participation under multiple codes. Issue one code per eligible participant. The cookie resumes the session in the same browser. Withdrawals are excluded from analysis; implement institutionally required deletion/retention procedures before collection. E4 opens on days 3–7 after session start; a separate invitation/contact process is needed.
+
+## Analysis
+
+```bash
+python3 Main.py --analyze --db private/study.sqlite
+```
+
+The analysis refuses missing databases. It validates stimulus hashes, derives participant-level M1–M5, recall scores for E4, paired percentile bootstrap intervals (5,000 resamples), sign-flip p-values (99,999), Holm corrections, and false-rejection/time margin criteria. Data collection and analysis code are not empirical findings. Tests use disposable mock responses solely for functional verification. No participant responses are shipped. Raw decision events and confidence/comprehension answers are stored in SQLite with server timestamps.
+
+## Conditions and limits
+
+B1 exposes technical fields; B2 adds trigger-based caution; P1 adds consequence fields; A1 removes explicit persistence and A2 removes asset-consequence text; A3 aliases B2. ERC-20 transfer and approval, ERC-2612 fixture permits, NFT operator and individual NFT approval, and ordinary fixture messages are supported. Unknown methods fail explicitly. The scope of a permit submission deadline is not the lifetime of the resulting allowance. The maximum uint256 is effectively unlimited, not mathematically infinite. Approval behavior assumes the declared fixture ABI; fee-on-transfer, proxy behavior, arbitrary custom dApps and real chain state are out of scope.
+
+The present release is a technical research implementation, not a completed human study. E1 author-authored checks and benchmark run locally, but the specified laptop/independent reviewer are unavailable. E2, E3, E4, pilot recruitment, full precollection power simulation and ethics clearance are outstanding. The current analysis lacks the full design-based reassignment sensitivity, component-specific graphical panels, calibration cluster intervals, and full attrition sensitivity; do not treat it as a frozen confirmatory analysis. Fresh installation from an external package registry was not tested. No observed security/usability effect is claimed.
+
+## Files
+- Main.py: run orchestration and technical measurements.
+- semantics.py: validation, fixture ABI matching, extraction and renderers.
+- corpus.py, data/corpus.json: corpus and schedules.
+- study.py, study.html: local study app, event persistence and follow-up.
+- analysis.py: observed-data processing and paired estimators.
+- test_project.py: semantic, schedule, statistical and session integration tests.
