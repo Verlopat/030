@@ -1,0 +1,14 @@
+{
+  "fixture_count": 72,
+  "fields_checked": 720,
+  "mismatches": 0,
+  "benchmark_batches": 30,
+  "median_seconds": 0.0007497705,
+  "iqr_seconds": 0.00014879524999999994,
+  "peak_rss_mb": 23.24609375,
+  "reference_status": "author-authored, not independently reviewed",
+  "E2": "not run: human data required",
+  "E3": "not run: human data required",
+  "E4": "not run: human follow-up required",
+  "elapsed_seconds": 0.05899155600013728
+}
