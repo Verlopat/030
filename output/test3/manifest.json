@@ -1,0 +1,29 @@
+{
+  "verified_source_commit": "58ceb359e52be16fef22bbbcefb8827b4afb2b50",
+  "source_verification": "All listed source files compared exactly to main via GitHub connector after tests.",
+  "source_sha256": {
+    "Main.py": "92b98873f887fd3388b40b31dd547bcd7f703336f5db8bd3149d784913e1b318",
+    "semantics.py": "5a105136867e6ae19c00b76a5f5e9b79af142665e8642430e35e028e7fd22a0a",
+    "corpus.py": "b776a6df6dc078fd0a04759ce2972131256b056a212f105a20fb9a28eb2b4d47",
+    "study.py": "04dc2e225e2c98d5b144f0c21ed9fbfad37e0c3e12036eb320f27a720d03f5cd",
+    "study.html": "990128e20406b8231b438e749a8353e0c56cf4ffc002acd1f4425113c19a4199",
+    "analysis.py": "f6f44445d7afe9b0570b35e254cea28dc4c5003880ab614f01e8f90109d2d091",
+    "test_project.py": "2942fd26c1a01acfeba088411726cfd61ad1a3c5590c6b3dc7736d79bd70240b",
+    "requirements.txt": "405b17c564e8f4751ac87cd73576547f725ec95a485accd5cacf38036ac8c75e",
+    ".gitignore": "c901be153e425fb441793ee9211058611b1fa97e9d9278f6d7bb025d7f8991e6",
+    ".env.example": "033b8f543264e7d77e41c91552f4434b55d12b5078812ac41c07661dfd6607fd",
+    "README.md": "334f6e6d2d0102435abb9ee9f8d8a5dec41fd9ca482f8f7bf0b8154ada5cc548",
+    "data/corpus.json": "61193d876e98f417d6269ec6e44d9cca1169bb699b8b2d608a9176b175e73a08",
+    "power.py": "801ca8d0452f6513d8957ed39f82b14a87bf01903e0962974f3293ee82d8bce6",
+    "randomization.py": "c6b690d8053726ed4e52d999283aae6bc492fd846dc28f0194d5582123709c00"
+  },
+  "evidence_sha256": {
+    "experiment_summary.json": "a62a02ef6916660c8bc792464a73c97b719b817b3a54b7edcb0d1ae71c87f2b1",
+    "benchmark_runs.csv": "293b0bd65d1245bd8cdc7f150be6067ade7ccc9d250bf858b102b7d72ae7f133",
+    "planning_power.csv": "c7379fce5865488796eddaa48c29e38bc8c9bb1948bb89eeb349d8c28d9a6022",
+    "schedules.json": "154660f4fcadb7278acf930c46add1d14468eaa05fd5f7551aa8b030a04b30e1",
+    "semantic_validation.csv": "6d46edbf25116b91c17fd511ad4430838ffdc816cd96063c57798698dee463a3",
+    "environment.json": "0ed78986bbcfd7c0017a1bf1af68eddb228f97da8cc38d7a2037eef056b55e25"
+  },
+  "planning_power_note": "Generated in separate planning simulation from the same power.py and corpus.py inputs. Not empirical human data."
+}
