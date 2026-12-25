@@ -1,6 +1,6 @@
-# Consequence-centered simulated signing study
+# Consequence-bound technical signing review
 
-A local deterministic explanation and controlled-study platform for fictional EVM signing requests. No wallet connections, real signatures, secrets or network-chain interactions. It does not infer arbitrary contract behavior.
+A deterministic technical review of canonical transaction and ERC-2612 typed-data requests against independently supplied structured intent and registered fixture state. The original controlled-study platform is retained as a separate optional mode. No live wallet, deployed EVM, signature verification, or claims about human behavior.
 
 ## Requirements and execution
 
@@ -16,9 +16,24 @@ python3 Main.py
 python3 -m unittest -v
 ```
 
-The default run validates 72 authored fixtures (54 development, of which 48 are the balanced main set, plus 18 ablation). It produces an incrementing output/testN directory with field-level semantic comparisons, a 30-batch benchmark, schedules, environment and summary. The benchmark renders B1/B2/P1 for each of the 48 main scenarios after three warmups. RSS is Linux process high-water mark, not a separately measured process tree. Hosted power and thermal conditions are not controlled. The reference corpus is independently unreviewed: zero mismatches establishes internal consistency only. All fixtures are fictional.
+The default run executes the new technical evaluation (100 seeded cases per stratum, 12,500 cases and seven methods) in a new output/technicalN directory. Run `python3 Main.py --reps 10` for a smaller check. Output contains per-case decisions and latency, scenario/family summaries, state-effect comparisons, 17 adapted external regression checks, repeated scaling measurements, manifests and environment. The corpus is generated from code with a fixed seed; it is synthetic, intentionally enriched for one-factor faults, and not a population sample. The separately authored ledger-style oracle is not an independent EVM or external ground truth.
 
-## Study UI
+Use `python3 Main.py --legacy-study` for the older run, which validates 72 authored fixtures (54 development, of which 48 are the balanced main set, plus 18 ablation). It produces an incrementing output/testN directory with field-level semantic comparisons, a 30-batch benchmark, schedules, environment and summary. The benchmark renders B1/B2/P1 for each of the 48 main scenarios after three warmups. RSS is Linux process high-water mark, not a separately measured process tree. Hosted power and thermal conditions are not controlled. The reference corpus is independently unreviewed: zero mismatches establishes internal consistency only. All fixtures are fictional.
+
+## Technical evaluator
+
+- technical.py: strict envelope parsing, contract-profile context binding, snapshot state, structured intent, and digest-bound decision/effect.
+- transition_oracle.py: separately implemented reference ledger, based on the standards and selected upstream test behavior.
+- technical_cases.py: seeded case construction and independent mutation labels.
+- external_cases.py: adapted assertions from OpenZeppelin v5.4.0 (not upstream execution).
+- technical_eval.py: comparative and ablation evaluation, scaling, and raw evidence.
+- test_technical.py: regression, binding, and 5,000 parser-mutation checks.
+
+An ALLOW only means that the declared modeled request satisfies the supplied structured intent at the trusted snapshot. It is not a guarantee of transaction success or security. A permit effect is conditional on valid signing and later submission; its deadline does not expire its eventual allowance. The request SHA-256 binds canonical JSON, not the EIP-712 signature or on-chain transaction bytes. The model excludes arbitrary contracts, nonstandard tokens, proxy upgrades, network state changes, gas, signature validity and real chain execution. A fixture code ID is not a bytecode hash. Selector and ABI baselines are constructed heuristics, not measurements of commercial wallets. Read the raw decision results as controlled counts, not real-world rates.
+
+Published run evidence includes raw CSV files compressed with gzip and stored as Base64 text (decode with `base64 -d file.csv.gz.b64 | gzip -d > file.csv`); the entire deterministic evaluation can be regenerated with the default command.
+
+## Legacy study UI
 
 ```bash
 python3 Main.py --serve
