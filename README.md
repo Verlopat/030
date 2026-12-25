@@ -24,9 +24,13 @@ The default run validates 72 authored fixtures (54 development, of which 48 are 
 python3 Main.py --serve
 ```
 
-Open http://127.0.0.1:8000. Collection is disabled by default. Before collecting real data, secure the applicable review determination, obtain independent semantic review, finalize the consent materials, verify all question/condition fidelity, complete the pilot, run a power analysis and freeze the protocol. Collection is local only; it is not a hardened public service. The included consent text is a generic starting point, not institutionally approved consent.
+Open http://127.0.0.1:8000. Collection is disabled by default. Before collecting real data, secure the applicable review determination, obtain independent semantic review, finalize the consent materials, verify all question/condition fidelity, complete the separate pilot, review the planning power analysis and freeze the protocol. Collection is local only; it is not a hardened public service. The included consent text is a generic starting point, not institutionally approved consent.
 
 To authorize local collection, set STUDY_REVIEW_APPROVED=yes and STUDY_INVITE_HASHES to comma-separated SHA-256 hashes of investigator-issued unique cryptographically random invite codes. Then execute `python3 Main.py --serve --collect`. Keep participant invitations separate from behavioral records. Do not commit the environment variables or database. E2 and E3 use randomized balanced schedule blocks; unique invitation codes prevent repeat use of one code, not duplicate participation under multiple codes. Issue one code per eligible participant. The cookie resumes the session in the same browser. Withdrawals are excluded from analysis; implement institutionally required deletion/retention procedures before collection. E4 opens on days 3–7 after session start; a separate invitation/contact process is needed.
+
+## Power planning
+
+Run `python3 Main.py --power` to execute 54 configurations with 2,000 simulated studies each. The simulated effects are nominal and clipped, not measured population quantities. The discrete paired sign-flip tail is exact here instead of Monte Carlo, eliminating its sampling error while evaluating the same null and Holm family. Review and freeze inputs after the pilot; these planning estimates are not participant findings.
 
 ## Analysis
 
@@ -40,7 +44,7 @@ The analysis refuses missing databases. It validates stimulus hashes, derives pa
 
 B1 exposes technical fields; B2 adds trigger-based caution; P1 adds consequence fields; A1 removes explicit persistence and A2 removes asset-consequence text; A3 aliases B2. ERC-20 transfer and approval, ERC-2612 fixture permits, NFT operator and individual NFT approval, and ordinary fixture messages are supported. Unknown methods fail explicitly. The scope of a permit submission deadline is not the lifetime of the resulting allowance. The maximum uint256 is effectively unlimited, not mathematically infinite. Approval behavior assumes the declared fixture ABI; fee-on-transfer, proxy behavior, arbitrary custom dApps and real chain state are out of scope.
 
-The present release is a technical research implementation, not a completed human study. E1 author-authored checks and benchmark run locally, but the specified laptop/independent reviewer are unavailable. E2, E3, E4, pilot recruitment, full precollection power simulation and ethics clearance are outstanding. The current analysis lacks the full design-based reassignment sensitivity, component-specific graphical panels, calibration cluster intervals, and full attrition sensitivity; do not treat it as a frozen confirmatory analysis. Fresh installation from an external package registry was not tested. No observed security/usability effect is claimed.
+The present release is a technical research implementation, not a completed human study. E1 author-authored checks and benchmark run locally, but the specified laptop/independent reviewer are unavailable. E2, E3, E4, pilot recruitment, pilot-informed power/protocol freeze and ethics clearance are outstanding. The current analysis includes conditional schedule-randomization sensitivity (conditional on realized eligible subset/block membership), but lacks component-specific graphical panels, calibration cluster intervals, and full attrition sensitivity; do not treat it as a frozen confirmatory analysis. Fresh installation from an external package registry was not tested. No observed security/usability effect is claimed.
 
 ## Files
 - Main.py: run orchestration and technical measurements.
