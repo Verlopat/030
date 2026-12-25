@@ -1,0 +1,18 @@
+case,source_path,expected_decision,actual_decision,expected_fields,pass
+transfer all balance,test/token/ERC20/ERC20.behavior.js,ALLOW,ALLOW,"{'owner_balance': 0, 'recipient_balance': 105, 'immediate_transfer': 100}",True
+transfer zero,test/token/ERC20/ERC20.behavior.js,ALLOW,ALLOW,"{'owner_balance': 100, 'recipient_balance': 5}",True
+transfer exceeds balance,test/token/ERC20/ERC20.behavior.js,DENY,DENY,{},True
+transfer to zero,test/token/ERC20/ERC20.behavior.js,DENY,DENY,{},True
+approve replaces prior value,test/token/ERC20/ERC20.behavior.js,ALLOW,ALLOW,"{'allowance': 42, 'owner_balance': 100, 'immediate_transfer': 0}",True
+approval allowed above balance,test/token/ERC20/ERC20.behavior.js,ALLOW,ALLOW,"{'allowance': 42, 'owner_balance': 1}",True
+approve zero spender,test/token/ERC20/ERC20.behavior.js,DENY,DENY,{},True
+NFT approval set,test/token/ERC721/ERC721.behavior.js,ALLOW,ALLOW,"{'token_approved': '0x2222222222222222222222222222222222222222', 'durable_scope': 'token'}",True
+NFT approval cleared,test/token/ERC721/ERC721.behavior.js,ALLOW,ALLOW,"{'token_approved': '0x0000000000000000000000000000000000000000', 'durable_scope': 'none'}",True
+NFT approval requires ownership,test/token/ERC721/ERC721.behavior.js,DENY,DENY,{},True
+NFT unknown token,test/token/ERC721/ERC721.behavior.js,DENY,DENY,{},True
+operator grant,test/token/ERC721/ERC721.behavior.js,ALLOW,ALLOW,{'operator': True},True
+operator revoke,test/token/ERC721/ERC721.behavior.js,ALLOW,ALLOW,{'operator': False},True
+operator zero address,test/token/ERC721/ERC721.behavior.js,DENY,DENY,{},True
+permit conditional allowance and nonce,test/token/ERC20/extensions/ERC20Permit.test.js,ALLOW,ALLOW,"{'allowance': 42, 'nonce': 1, 'conditional_on_signature': True}",True
+replayed nonce,test/token/ERC20/extensions/ERC20Permit.test.js,DENY,DENY,{},True
+expired permit,test/token/ERC20/extensions/ERC20Permit.test.js,DENY,DENY,{},True
