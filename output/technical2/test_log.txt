@@ -1,0 +1,22 @@
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+test_all_reference_fields (test_project.TechnicalTests.test_all_reference_fields) ... ok
+test_bad_values_and_calldata (test_project.TechnicalTests.test_bad_values_and_calldata) ... ok
+test_conditions (test_project.TechnicalTests.test_conditions) ... ok
+test_end_to_end_and_withdrawal (test_project.TechnicalTests.test_end_to_end_and_withdrawal) ... ok
+test_exact_power_tail (test_project.TechnicalTests.test_exact_power_tail) ... ok
+test_inference_seeded (test_project.TechnicalTests.test_inference_seeded) ... ok
+test_maximum_and_decimal (test_project.TechnicalTests.test_maximum_and_decimal) ... ok
+test_permit_deadline_independent_from_persistence (test_project.TechnicalTests.test_permit_deadline_independent_from_persistence) ... ok
+test_schedules (test_project.TechnicalTests.test_schedules) ... ok
+test_adapted_regressions (test_technical.TechnicalEvaluationTests.test_adapted_regressions) ... ok
+test_binding_changes (test_technical.TechnicalEvaluationTests.test_binding_changes) ... ok
+test_canonical_json_order (test_technical.TechnicalEvaluationTests.test_canonical_json_order) ... ok
+test_no_intent_independent (test_technical.TechnicalEvaluationTests.test_no_intent_independent) ... ok
+test_parser_fuzz (test_technical.TechnicalEvaluationTests.test_parser_fuzz) ... ok
+test_stratified_reference (test_technical.TechnicalEvaluationTests.test_stratified_reference) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 1.540s
+
+OK
