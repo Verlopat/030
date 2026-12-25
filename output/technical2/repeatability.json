@@ -1,0 +1,7 @@
+{
+  "runs": 2,
+  "decision_and_effect_columns_identical": true,
+  "cases_per_run": 12500,
+  "methods": 7,
+  "timing_varies": true
+}
