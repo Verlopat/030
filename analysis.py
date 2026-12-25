@@ -5,6 +5,7 @@ import numpy as np
 import pandas as pd
 from corpus import load_or_create
 from study import questions
+from randomization import schedule_sensitivity
 
 BOOT=5000; PERM=99999; SEED=202603; BATCH=256
 def inference(d, transform=lambda x:x, seed=SEED, boot=BOOT, perm=PERM):
@@ -115,7 +116,12 @@ def analyze(db_path,out):
         else:
             families=[[contrast(pm,'persistence','P1','A1','components'),contrast(pm,'asset','P1','A2','components')]]
             extra=[contrast(pm,m,'P1',c,'exploratory') for m in ('M1','M2') for c in ('A1','A2')]
-        for family in families:holm(family)
+        for family in families:
+            holm(family)
+            for x in family:
+                x.update(schedule_sensitivity(pm,g,x['metric'],x['left'],x['right']))
+                if 'schedule_p' in x and 'p_holm' in x:
+                    x['analysis_sensitive_raw_threshold']=(x['schedule_p']<.05)!=(x['p']<.05)
         pd.DataFrame([x for f in families for x in f]+extra).to_csv(out/f'{exp.lower()}_inference.csv',index=False)
         status[exp]=f'{pm.pid.nunique()} eligible participants'
     if not recall.empty:
